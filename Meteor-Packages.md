@@ -7,6 +7,8 @@ This is the smallest package in the repository. It contains a number of helper f
 ### Tabbed Study Work List (*worklist*)
 This package holds Meteor components and functions for the tabbed Work List structure found in the bundled applications. The Work List package is responsible for searching and displaying results in the worklist and creating / deleting tabs. Upon tab creation / focus, the Viewer template is rendered into the tab container with the set of specified studies. When the tab is changed, the entire Viewer is removed from the DOM tree.
 
+![(Lesion Tracker) Worklist Screenshot](https://github.com/OHIF/Viewers/blob/master/img/worklist.png)
+
 ### Basic Viewer Components (*viewerbase*)
 This is the largest package in the repository. It holds a large number of re-usable Meteor components that are used to build both the OHIF Viewer and Lesion Tracker.
 
