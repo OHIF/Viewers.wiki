@@ -4,9 +4,11 @@ This repository holds two distinct applications:
 
 1. The **OHIF Viewer**: A general purpose DICOM Viewer ([demo](http://viewer.ohif.org/))
 
-![OHIF Viewer Screenshot](https://github.com/OHIF/Viewers/blob/master/img/app.png)
+![OHIF Viewer Screenshot](https://github.com/OHIF/Viewers/blob/master/img/viewer.png)
 
 2. **Lesion Tracker**: An oncology-focused imaging application ([demo](http://lesiontracker.ohif.org/))
+
+![Lesion Tracker Screenshot](https://github.com/OHIF/Viewers/blob/master/img/lesionTracker.png)
 
 It also contains several [Meteor Packages](Meteor_Packages) which are used to build both of these applications.
 
