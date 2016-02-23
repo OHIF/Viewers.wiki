@@ -22,3 +22,18 @@
   ````
   ./setupLocalOrthanc.sh
   ````
+
+4. Set up CORS proxy in Windows environment
+  * Grab a windows copy of NodeJS at [official website](https://nodejs.org/en/)
+  * Open command line prompt, install http-proxy
+
+  ````
+  npm install -g http-proxy
+  ````
+
+  * In /etc/nodeCORSProxy.example , change the proxy target to your Orthanc host.
+  
+  ````
+  cp /etc/nodeCORSProxy.example /etc/nodeCORSProxy.js
+  node /etc/nodeCORSProxy.js
+  ````
