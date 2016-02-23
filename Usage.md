@@ -34,6 +34,6 @@
   * In /etc/nodeCORSProxy.example , change the proxy target to your Orthanc host.
   
   ````
-  cp /etc/nodeCORSProxy.example /etc/nodeCORSProxy.js
-  node /etc/nodeCORSProxy.js
+  cp etc/nodeCORSProxy.example etc/nodeCORSProxy.js
+  node etc/nodeCORSProxy.js
   ````
