@@ -1,6 +1,0 @@
-scc
-asc
-ac
-c
-cs
-a
