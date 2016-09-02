@@ -13,27 +13,3 @@
   ````
   ./bin/localhost.sh
   ````
-
-
-3. Set up the Cross-origin resource sharing (CORS) proxy.
-  * Open a new terminal tab at the root of the Viewers repository.
-  * Run the Cross-origin resource sharing (CORS) proxy server in /etc
-
-  ````
-  ./setupLocalOrthanc.sh
-  ````
-
-4. Set up CORS proxy in Windows environment
-  * Grab a windows copy of NodeJS at [official website](https://nodejs.org/en/)
-  * Open command line prompt, install http-proxy
-
-  ````
-  npm install -g http-proxy
-  ````
-
-  * In /etc/nodeCORSProxy.example , change the proxy target to your Orthanc host.
-  
-  ````
-  cp etc/nodeCORSProxy.example etc/nodeCORSProxy.js
-  node etc/nodeCORSProxy.js
-  ````
