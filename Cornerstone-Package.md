@@ -11,7 +11,7 @@ A lightweight JavaScript library for displaying medical images in modern web bro
 A library built on top of cornerstone that provides a set of common tools needed in medical imaging to work with images and stacks of images
 
 - [Cornerstone Math](https://github.com/chafey/cornerstoneMath):
-Math and computation geometry functionality for Cornerstone
+Math and computational geometry functionality for Cornerstone
 
 - [Cornerstone WADO Image Loader](https://github.com/chafey/cornerstoneWADOImageLoader):
 A Cornerstone Image Loader for DICOM P10 instances over HTTP. This can be used to integrate cornerstone with WADO-URI servers or any other HTTP based server that returns DICOM P10 instances (e.g. Orthanc or custom servers).
