@@ -1,4 +1,3 @@
-### Adding a tool to the Viewer
 To add a tool to the Viewer there are a few steps:
 
 1. Add the tool itself to the repository.
