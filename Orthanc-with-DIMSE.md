@@ -11,7 +11,7 @@ to the DicomModalities section of Orthanc's Configuration.json
 It should now be possible to start the OHIF Viewer using
 
 ````bash
-PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
+METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
 ````
 
 and have association complete successfully.
