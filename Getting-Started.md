@@ -13,9 +13,9 @@
   * Run Meteor using one of the available configuration files.
 
   ````
-  PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDICOMWeb.json
-  PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
-  PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
+  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDICOMWeb.json
+  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
+  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
   ````
 
   **Note:** On Windows, you may need to set PACKAGE_DIRS="../Packages" in your Environment Variables in your operating system setting.
