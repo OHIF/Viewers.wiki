@@ -4,7 +4,7 @@ To add a tool to the Viewer there are a few steps:
 
   If you're using something from Cornerstone Tools you can skip this step.
 
-  Some examples of custom tools can be found in the lesion tracker:   https://github.com/OHIF/Viewers/tree/master/Packages/lesiontracker/client/compatibility
+  Some examples of custom tools can be found in the lesion tracker:   https://github.com/OHIF/Viewers/tree/master/Packages/ohif-lesiontracker/client/compatibility
 
 2. Add the toolbar button itself to the array of tools in the Toolbar:
   https://github.com/OHIF/Viewers/blob/574a6d02b090b8b2f020430c5919f8377b8316c6/OHIFViewer/client/components/toolbarSection/toolbarSection.js
