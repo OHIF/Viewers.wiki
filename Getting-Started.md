@@ -13,10 +13,11 @@
   * Run Meteor using one of the available configuration files.
 
   ````
-  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDICOMWeb.json
-  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
-  METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
+  ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDICOMWeb.json
+  ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDIMSE.json
+  ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
   ````
+  **Note:** In the above, replace <serverip> with the ip address of the server that's running meteor and <port> with the port meteor is configured to listen on
 
   **Note:** On Windows, you may need to set PACKAGE_DIRS="../Packages" in your Environment Variables in your operating system setting.
 
