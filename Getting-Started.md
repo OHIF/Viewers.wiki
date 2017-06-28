@@ -1,16 +1,26 @@
 # Getting Started
 
-1. Set up a DICOM server:
+Set up the OHIF Viewer (or LesionTracker) application:
+  * [Install Meteor](https://www.meteor.com/install)
+  * Clone [the Viewers repository](https://github.com/OHIF/Viewers.git)
+  * Open a new terminal tab in one of the Application directories (OHIFViewer or LesionTracker)
+  * Run Meteor
+
+  ````
+  ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/publicOrthancDICOMWeb.json
+  ````
+
+The config above uses a publicly hosted instance of the Orthanc DICOM server to provide DICOM studies via DICOMWeb.  This is an easy way to get up and running quickly, but for software developers, there can be advantages to hosting your own DICOM server.  You can control what images are on it and it will respond much faster. 
+
+Set up a DICOM server:
   * Install [Orthanc from scratch](http://www.orthanc-server.com/download.php), or [via docker](https://github.com/OHIF/Viewers/wiki/Orthanc-with-Docker-Usage)
   * Or use [DCM4CHEE via docker](https://github.com/OHIF/Viewers/wiki/DCM4CHEE-with-Docker-Usage)
   * Upload some data into your archive (e.g. with DCMTK's [storescu](http://support.dcmtk.org/docs/storescu.html) or your archive's web interface)
   * Leave the server running
 
-2. Set up the OHIF Viewer (or LesionTracker) application:
-  * Install Meteor
-  * Clone the Viewers repository
-  * Open a new terminal tab in one of the Application directories (OHIFViewer or LesionTracker)
-  * Run Meteor using one of the available configuration files.
+Starting the viewer:
+  * Run Meteor using one of the config files below:
+
 
   ````
   ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/orthancDICOMWeb.json
@@ -18,8 +28,6 @@
   ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/dcm4cheeDIMSE.json
   ````
   **Note:** In the above, replace <serverip> with the ip address of the server that's running meteor and <port> with the port meteor is configured to listen on
-
-  **Note:** On Windows, you may need to set PACKAGE_DIRS="../Packages" in your Environment Variables in your operating system setting.
 
 ### DIMSE or DICOMWeb?
 
