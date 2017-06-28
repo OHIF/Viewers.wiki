@@ -16,8 +16,6 @@ The config above uses a publicly hosted instance of the Orthanc DICOM server to 
   * Or use [DCM4CHEE via docker](https://github.com/OHIF/Viewers/wiki/DCM4CHEE-with-Docker-Usage)
   * Upload some data into your archive (e.g. with DCMTK's [storescu](http://support.dcmtk.org/docs/storescu.html) or your archive's web interface)
   * Leave the server running
-
-Starting the viewer:
   * Run Meteor using one of the config files below:
 
 
