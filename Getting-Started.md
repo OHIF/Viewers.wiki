@@ -10,9 +10,8 @@ Set up the OHIF Viewer (or LesionTracker) application:
   ROOT_URL=http://<serverip>:<port> METEOR_PACKAGE_DIRS="../Packages" meteor --settings ../config/publicOrthancDICOMWeb.json
   ````
 
-The config above uses a publicly hosted instance of the Orthanc DICOM server to provide DICOM studies via DICOMWeb.  This is an easy way to get up and running quickly, but for software developers, there can be advantages to hosting your own DICOM server.  You can control what images are on it and it will respond much faster. 
+The config above uses a publicly hosted instance of the Orthanc DICOM server to provide DICOM studies via DICOMWeb.  This is an easy way to get up and running quickly, but for software developers, there can be advantages to hosting your own DICOM server.  You can control what images are on it and it will respond much faster.  To do that, you would need to do something like:
 
-Set up a DICOM server:
   * Install [Orthanc from scratch](http://www.orthanc-server.com/download.php), or [via docker](https://github.com/OHIF/Viewers/wiki/Orthanc-with-Docker-Usage)
   * Or use [DCM4CHEE via docker](https://github.com/OHIF/Viewers/wiki/DCM4CHEE-with-Docker-Usage)
   * Upload some data into your archive (e.g. with DCMTK's [storescu](http://support.dcmtk.org/docs/storescu.html) or your archive's web interface)
