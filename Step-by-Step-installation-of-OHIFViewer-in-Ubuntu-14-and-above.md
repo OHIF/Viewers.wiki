@@ -3,11 +3,11 @@ Hi there,
 It's a step-by-step guide to install the Ohif viewer
 
 # Install requirements
-apt-get install nodejs-legacy
-apt-get install nodejs
-apt-get install mongodb
-apt-get install npm
-curl https://install.meteor.com/ | sh
+* apt-get install nodejs-legacy
+* apt-get install nodejs
+* apt-get install mongodb
+* apt-get install npm
+* curl https://install.meteor.com/ | sh
 
 # Create an external share to persist the exams
 cd /mnt/
