@@ -44,7 +44,7 @@ It's a step-by-step guide to install the Ohif viewer
 * npm install
 * cd ../..
 * export MONGO_URL=mongodb://localhost:27017/myapp
-* export ROOT_URL=http://10.130.0.90:3000
+* export ROOT_URL=http://10.130.0.90:3000 (!NOTE: in case that you use FQDN you should replace the url to: http://FQDN:3000)
 * export PORT=3000
 
 # Run OHIFViewer
