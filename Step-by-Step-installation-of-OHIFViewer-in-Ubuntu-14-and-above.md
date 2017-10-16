@@ -50,3 +50,7 @@ It's a step-by-step guide to install the Ohif viewer
 # Run OHIFViewer
 * cd opt/ohif/bundle/
 * node main.js &
+
+# Run OHIFViewer as a service
+* npm install -g pm2
+* pm2 start /opt/ohif/bundle/main.js
