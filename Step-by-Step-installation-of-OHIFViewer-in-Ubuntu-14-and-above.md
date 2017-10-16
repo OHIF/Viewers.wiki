@@ -54,3 +54,8 @@ It's a step-by-step guide to install the Ohif viewer
 # Run OHIFViewer as a service
 * npm install -g pm2
 * pm2 start /opt/ohif/bundle/main.js
+
+# Run after boot
+* pm2 startup systemd
+* sudo env PATH=$PATH:/usr/bin /usr/lib/node_modules/pm2/bin/pm2 startup systemd -u $user--hp /home/$user
+(NOTE: $user is the user who ran pm2 startup)
