@@ -34,7 +34,7 @@ It's a step-by-step guide to install the Ohif viewer
 # Install the OHIFViewer application
 * cd /opt/Viewers/OHIFViewer/
 * npm install --production
-* export METEOR_PACKAGE_DIRS="/mnt/images/Viewers/Packages/"
+* export METEOR_PACKAGE_DIRS="/opt/Viewers/Packages/"
 * export METEOR_SETTINGS=$(cat /opt/Viewers/config/orthancDICOMWeb.json)
 * cd /opt
 * mkdir ohif
