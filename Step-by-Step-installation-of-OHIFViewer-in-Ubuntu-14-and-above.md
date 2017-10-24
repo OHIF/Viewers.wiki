@@ -20,9 +20,10 @@ It's a step-by-step guide to install the Ohif viewer
 * cd Viewers
 * git clone https://github.com/OHIF/Viewers
 
-# Run the Orthanc container as webdicom
-* docker create --name sampledata -v /mnt/images/ jodogne/orthanc-plugins
-* docker run --volumes-from sampledata -p 4242:4242 -p 8042:8042 jodogne/orthanc-plugins &
+# Run the Orthanc container as webdicom with permanent storage
+* mount -t cifs //${IP_address}/${folder} /images -o username=${username},password=${password}
+* docker run -d -P --name ohif -p 4242:4242 -p 8042:8042 -v /images:/var/lib/orthanc/db jodogne/orthanc-plugins 
+NOTE: /images is the folder of the HOST machine where we want to store the images and it has been mounted with a shared folder in an external storage
 
 # Prepare the MongoDB
 * cd /
