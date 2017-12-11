@@ -131,18 +131,21 @@ LesionTracker mainly consists of 3 pages:
 LesionTracker requires authentication to access the viewer. 
 If you are already a registered user, enter Your Email and Password and click **Sign In**  
 
+![Login](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Login.png)   
+
 #### Register An Account   
 
 If you are a new user, click **Need An Account** and fill the all fields and click **Join Now**
 
-<!-- (Add Need an Account page screenshot) -->   
+![Need Account](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Need_Account.png)   
 
 Note: There is a Test Drive button on the top-right of Login page. Test Drive is used to skip registration process and allows to use LesionTracker with a test account. This will be removed in the next versions.
 
 #### Forgot Password   
 
 To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.   
-<!-- (Add Forgot Password page screenshot) -->  
+
+![Need Account](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Forgot_Password.png)   
 
 
 
@@ -449,5 +452,6 @@ To Change Password, click Configuration menu icon at the top-right of the worksp
 #### 6. Logout   
 
 To Logout, click Logout on the Configuration menu.   
-    <!-- (Add Logout screenshot) -->   
+![Logout](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Logout.png)   
+
 
