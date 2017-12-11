@@ -64,10 +64,15 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 1. Open the Start Menu.  
 2. Click Settings.  
-3. Click System on the Settings menu. 
-4. Select Apps&features from the left panel.  
+3. Click Apps on the Settings menu. 
+4. Select Apps & features from the left panel.  
 5. Find the LesionTracker in programs list and click LesionTracker, then click the Uninstall.  
+
+![Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Uninstall.png)   
+
 6. Click Uninstall from the LesionTracker Setup dialog.  
+
+![Launch Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Uninstall.png)   
 
 When the uninstallation is done, the uninstallation will remove;  
 
