@@ -26,4 +26,13 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
     * **Start Services.exe:** Starts LesionTracker, MongoDB and Orthanc services manually.
     * **Stop Services.exe:** Stops LesionTracker, MongoDB and Orthanc services manually.
     * **Turn Off Auto Services.exe:** Configures to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.
-    * **Turn On Auto Services.exe:** Configures not to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.
+    * **Turn On Auto Services.exe:** Configures not to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.  
+
+
+#### Windows 10 Uninstallation
+1. Open the Start Menu.  
+2. Click Settings.  
+3. Click System on the Settings menu. 
+4. Select Apps&features from the left pane.
+5. Find the LesionTracker in programs list and click LesionTracker, then click the Uninstall.  
+6. Click Uninstall from the LesionTracker Setup dialog.  
