@@ -92,4 +92,301 @@ You will be redirected to Study List after the login.
 1. Study List allows to sort each column. To sort studies, click the desired column header.  
 2. Study List is filterable for each column and you can filter by more than one column by typing in the column field. To filter a column, type the text in the desired column header field and press Enter.   
 3. Pagination is provided for the Study List at the bottom of the page. You can change the number of rows per page or the current page.   
-<!-- (Add Study List screenshot by bordering sections) -->
+<!-- (Add Study List screenshot by bordering sections) -->   
+
+#### Study Context Menu   
+
+When you right-click on the study row, Study Context Menu will pop up. Study Context Menu includes operations in the study level.
+
+#### 1. View a Study   
+
+To view a study, simply double-click on the study row or select View option on the Study Context Menu, then you will be redirected to Viewer page.
+<!-- (Add Study Context Menu screenshot by selecting View option) -->
+
+#### 2. Timepoint Association   
+
+1. To link a study with a timepoint, right-click on the study row and select Associate option on the Study Context Menu. You will see Study Association dialog.
+2. To link multiple studies at the same time, hold Shift key and select studies you would like to associate, then right-click and select Associate on the Study Context Menu
+<!-- (Add Study Context Menu screenshot by selecting Associate option) -->
+
+#### 2.1. Study Association Dialog   
+
+Study Association dialog allows you to select/unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click Save to save association.
+<!-- (Add Study Association Dialog screenshot) -->
+
+#### 3. Remove Timepoint Association   
+
+To unlink a timepoint association with a study, right-click on the study row and select Remove Association option on the Study Context Menu. Remove Association will be disabled if the study is already dissociated.  
+<!-- (Add Study Context Menu screenshot by selecting Remove Association option) -->
+
+#### 4. View Series Details   
+
+To view details of related series, right-click on the study row and select View Series Details option on the Study Context Menu, then Series Details dialog will pop up. Series Details dialog gives a summary of the selected study.  
+<!-- (Add Study Context Menu screenshot by selecting View Series Details option) -->
+
+#### 5. Anonymize (Under Development)
+
+#### 6. Send (Under Development)
+
+#### 7. Export (Under Development)
+
+#### 8. Delete (Under Development)
+
+
+### 3. Viewer   
+
+After you double-click the study, you will be redirected to Viewer page.
+<!-- (Add Viewer layout with the sections) -->
+
+#### 3.1. Image Viewer   
+
+Image Viewer provides to view and edit images. The basic patient and study data is displayed on the Image Viewer.
+<!-- (Add Image Viewer screenshot with overlay data) -->
+
+#### 3.2. Image Manipulation Tools  
+
+Image Manipulation Tools are available in the toolbar at the top of the workspace.
+
+* **Switch Studies and Series**  
+
+    There are a couple of ways to switch studies and series:
+
+    * **Quick Switch Tool**   
+    
+        Quick Switch Tool in the middle of the toolbar allows you to switch studies and series for the active image viewer easily. Selected series will be colored by the theme colors.   
+            <!-- (Add Quick Switch screenshot) -->
+        
+    * **Studies Panel**?   
+        Studies Panel at the left side of the workspace allows you to change 
+            <!-- (Add Studies panel screenshot) -->
+
+* **Zoom**  
+
+    There are a couple of ways to zoom the image:
+   
+    1. Select Zoom Tool and down on the image with the left mouse button.
+    2. Down on the image the right mouse button without selecting Zoom Tool.  
+    <!-- (Add Zoom Tool screenshot) -->  
+        
+* **Levels**  
+
+    There are a couple of ways to change the window/level of the image:
+    1. Select Levels Tool and drag on the image with the left mouse button. Dragging up decreases the level and dragging left decreases the window width.
+    2. Alternatively, you can use default Window/Level Presets which are defined in User Preferences dialog or create your window level values.  
+    <!-- (Add Levels Tool screenshot) -->  
+    
+* **Pan Tool**  
+
+    There are a couple of ways to pan the image:
+    1. Select Pan Tool and move the image around the screen with the left mouse button.  
+    2. Move the image around the screen with the middle mouse button without selecting Pan Tool.
+    <!-- (Add Pan Tool screenshot) -->  
+
+* **Scroll Tool**  
+
+    There are a number of ways to scroll images:
+    1. Scroll up and down the mouse wheel.
+    2. Drag the scroll bar at the right side of the image viewer.  
+    3. Use Up and Down buttons on the keyboard.
+
+#### 3.3. Response Criteria  
+
+LesionTracker supports Conformance Checks for RECIST 1.1 and click Trial to view Response Criteria details.  
+ 
+Note: Trial button is available if the study is associated with a timepoint.     
+    <!-- (Add Response Criteria screenshot) -->  
+
+#### 3.4. Measurements   
+
+To view measurements and manipulate the lesions, click Measurements button at the top-right of the workspace. The Measurements table will be displayed at the right side of the workspace. To hide the Measurements the table, click Measurements button.   
+    <!-- (Add Overal Measurements table screenshot) -->  
+
+Note: Measurements button is available if the study is associated with a timepoint.     
+
+#### 3.4.1. Target Tool      
+
+1. To create a target, select Target Tool and click on the image.  
+2. Hold, drag and release the mouse button to create the target.   
+3. To label the target, click Add Label button.   
+4. To resize the measurement, hover the mouse over the end points of the target then click and drag.   
+    <!-- (Add Target Tool screenshot) -->  
+5. To rename the lesion, click the lesion number in the Measurements table then click Relabel.   
+6. To delete the lesion, click the lesion number in the Measurements table then click Delete. It will delete the lesion from the Measurements table and the image.
+    <!-- (Add Target screenshot) -->  
+    
+#### 3.4.2. CR Target Tool   
+
+1. To make a lesion completely resolved, click Target Tool and select CR Target from Target Tool pop up.   
+    <!-- (Add CR Target Tool screenshot) -->  
+
+#### 3.4.3. UN Target Tool   
+
+1. To mark a lesion as unknown, click Target Tool and select UN Target from Target Tool pop up.   
+    <!-- (Add UN Target Tool screenshot) -->  
+    
+#### 3.4.4. Non-Target Tool   
+
+1. To create a non-target, select Non-Target Tool and click on the image.   
+2. Hold, drag and release the mouse button to create a non-target.   
+3. Select Lesion Location and Lesion Location Response then click Confirm.
+    <!-- (Add Non-Target screenshot) -->  
+    
+#### 3.4.5. View Lesion   
+
+To view the lesion on the image, click the measurement record in the Measurements table then the image which includes the lesion will be displayed by activating the selected lesion.   
+    <!-- (Add Active Lesion screenshot) -->  
+
+#### 3.4.6. Conformance Checks
+
+Any lesion that will conflict with Response Criteria for RECIST 1.1 will be flagged in the Measurements table. To view criteria noncomformities, click the icon at the left of the lesion record in the Measurements table.   
+    <!-- (Add Conformance Checks screenshot) -->    
+
+#### 3.4.7. Reports
+
+To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. A PDF file which includes target and non-target measurements with annotated image snapshots will be created.  
+    <!-- (Add generated report screenshot) -->  
+    
+#### 3.4.8. Save   
+
+There a couple of ways to save changes:
+1. Click Save button at the top-right of the workspace.
+2. Click Study list to save changes and go back to Study List.  
+    <!-- (Add Save button ans Study list screenshots) -->  
+
+
+#### 3.5. Timepoint Comparison   
+
+LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate the measurements on the timepoint images. To launch the compare mode:   
+1. Associate a study with Follow-up timepoint then double-click Follow-up study. Follow-up and Baseline studies will be displayed in 1x2 layout and Baseline study will show the image which includes the first target measurement as default. 
+2. Measurements in the Follow-up must be created in the same order as they were on Baseline.   
+    <!-- (Add Comparison Mode screenshot) -->   
+    
+    #### 3.5.1. Comparison   
+    Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
+        <!-- (Add Comparison tab screenshot) -->   
+
+    #### 3.5.2. Key Timepoints   
+    
+    Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
+            <!-- (Add Key Timepoints tab screenshot) -->   
+    
+    #### 3.5.3. Image Review   
+    
+    To compare the lesions in Baseline and Follow-up, click the lesion record in the Measurements table. The recorded lesions will be displayed on the Baseline and Follow-up images
+   
+    #### 3.5.4. Stack Scroll Tool   
+    
+    To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
+        <!-- (Add Stack Scroll Tool screenshot) -->   
+
+    #### 3.5.5. Assessment Progress 
+
+
+#### 3.6. HUD Panel   
+
+To have a quick view of the Measurements table, click HUD button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
+     <!-- (Add HUD Panel screenshot) -->   
+     
+ Note: HUD button is available if the study is associated with a timepoint.     
+
+     
+#### 3.7. Additional Tools
+
+#### 3.7.1. Temp Tool   
+
+To check the size of a lesion without adding to the Measurements table, select Temp Tool.  
+     <!-- (Add Templ Tool screenshot) -->   
+
+#### 3.7.2. Reset Tool   
+
+To reset the geometric orientation, position and magnification of the image in the active image viewer, click More button and select Reset Tool.  
+
+#### 3.7.3. Rotate Right Tool   
+
+To rotate the image in the active image viewer 90 degree clockwise, click More button and select Rotate Right Tool.     
+
+#### 3.7.4. Flip H Tool   
+
+To flip the image in the active image viewer horizontally, click More button and select Flip H Tool.  
+ 
+#### 3.7.5. Flip V Tool   
+
+To flip the image in the active image viewer vertically, click More button and select Flip V Tool.  
+
+#### 3.7.6. Invert Tool   
+
+To flip the image in the active image viewer, click More button and select Invert Tool.
+
+#### 3.7.7. Magnify Tool   
+
+Magnify Tool allows to zoom in a part of the image without changing zoom level of the whole image.  
+
+1. Click More button and select Magnify Tool.   
+2. Click and drag around the imahe with the left mouse button.  
+
+#### 3.7.8. Ellipse Tool   
+
+Ellipse Tool allows you to draw elliptical annotation with mean and standard deviation values.
+
+1. Click More button and select Ellipse Tool then click on the image.   
+2. Hold, move and release the mouse button to create the annotation.     
+
+#### 3.7.9. Download   
+
+To save the screenshot of the current active viewport by setting image sizes:
+
+1. Click More button and click Download tool.  
+2. Set image name and sizes and click Download. 
+
+#### 3.7.10. CINE Tool  
+
+CINE Tool allows to stack through images in the active viewport.  
+
+1. Click More button and click CINE Tool. The CINE dialog will pop up.  
+2. Click the desired media options.  
+
+### Configuration   
+
+To open Configuration menu, click Configuration menu icon at the top-right of the workspace.   
+
+#### 1. Audit Trails   
+
+1. To view Audit Trails, select View Audit Log from Configuration menu. 
+2. To filter audit logs for a column or multiple columns, type or select in the related column or columns.
+     <!-- (Add Audit Log dialog screenshot) -->   
+
+#### 2. Themes   
+
+1. To modify the colors in the viewer, select Themes from Configuration menu.  
+2. Select a theme Click Apply to change the theme.
+     <!-- (Add Audit Log dialog screenshot) -->   
+
+#### 3. Server Information   
+
+LesionTracker supports configuration of multiple servers and allows to switch between them. To configure the servers, click Server Information on the Configuration Menu.   
+    <!-- (Add Server Information screenshot) -->   
+
+#### 4. Preferences   
+
+To view User Preferences dialog, select Preferences on the Configuration menu. User Preferences dialog includes a couple of tabs:   
+
+**1. Keyboard Shortcuts**  
+
+There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
+      <!-- (Add Keyboard Shortcuts tab screenshot) -->   
+
+**2. Window W/L**   
+
+There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
+     <!-- (Add Window W/L tab screenshot) -->   
+
+#### 5. Change Password   
+
+To Change Password, click Configuration menu icon at the top-right of the workspace then select Change Password.   
+     <!-- (Add Change Password screenshot) -->   
+
+#### 6. Logout   
+
+To Logout, click Logout on the Configuration menu.   
+    <!-- (Add Logout screenshot) -->   
+
