@@ -280,7 +280,7 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
         <!-- (Add Stack Scroll Tool screenshot) -->   
 
     #### 3.5.5. Assessment Progress 
-
+    Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
 
 #### 3.6. HUD Panel   
 
