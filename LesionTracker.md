@@ -37,7 +37,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
     * It will launch computer's default browser and display LesionTracker image viewer if you click 'http://localhost:3000'
     * It will launch computer's default browser and enables to upload studies to Orthanc Server if you click 'http://localhost:8042'.   
 
-![Finish](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Final.png)   
+![Final](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Final.png)   
     
 * Also, LesionTracker installer will create two shortcuts named LesionTracker and Orthanc Server on the Desktop.
     * It will launch computer's default browser and display LesionTracker image viewer if you click LesionTracker application on the Desktop.
