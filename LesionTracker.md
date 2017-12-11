@@ -145,7 +145,7 @@ Note: There is a Test Drive button on the top-right of Login page. Test Drive is
 
 To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.   
 
-![Need Account](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Forgot_Password.png)   
+![Forgot Password](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Forgot_Password.png)   
 
 
 
@@ -155,7 +155,8 @@ You will be redirected to Study List after the login.
 1. Study List allows to sort each column. To sort studies, click the desired column header.  
 2. Study List is filterable for each column and you can filter by more than one column by typing in the column field. To filter a column, type the text in the desired column header field and press Enter.   
 3. Pagination is provided for the Study List at the bottom of the page. You can change the number of rows per page or the current page.   
-<!-- (Add Study List screenshot by bordering sections) -->   
+
+![Study List](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_StudyList.png)   
 
 #### Study Context Menu   
 
@@ -164,7 +165,8 @@ When you right-click on the study row, Study Context Menu will pop up. Study Con
 #### 1. View a Study   
 
 To view a study, simply double-click on the study row or select View option on the Study Context Menu, then you will be redirected to Viewer page.
-<!-- (Add Study Context Menu screenshot by selecting View option) -->
+
+![View Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Study.png)   
 
 #### 2. Timepoint Association   
 
