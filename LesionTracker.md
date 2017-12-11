@@ -60,7 +60,9 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 2. Select a patient and select a study of the patient.
 3. Select **Delete this study** in the Interact menu.   
 
-### LesionTracker   
+
+
+## LesionTracker   
 
 LesionTracker mainly consists of 3 pages:
 1. Login
@@ -84,6 +86,7 @@ Note: There is a Test Drive button on the top-right of Login page. Test Drive is
 
 To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.
 <!-- (Add Forgot Password page screenshot) -->  
+
 
 
 ### 2. Study List  
@@ -130,7 +133,8 @@ To view details of related series, right-click on the study row and select View 
 
 #### 7. Export (Under Development)
 
-#### 8. Delete (Under Development)
+#### 8. Delete (Under Development)   
+
 
 
 ### 3. Viewer   
