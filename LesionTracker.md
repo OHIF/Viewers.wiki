@@ -42,3 +42,54 @@ When the uninstallation is done, the uninstallation will remove;
 * The project folder, OHIF from C:\Program Files  
 * Background Services: LesionTracker Server, MongoDB and Orthanc services  
 * Shortcuts: LesionTracker and Orthanc Server shortcuts on the Desktop  
+
+
+### Manage Studies in Orthanc
+Orthanc is an open-source, simple and powerful standalone DICOM server which eases DICOM scripting and data management for clinical routine and medical research. LesionTracker installer installs Orthanc as a service and runs automatically in the background. Orthanc serves a web interface, Orthanc Explorer, and it can be accessed through http://localhost:8042 in your web browser or Orthanc Server shortcut which is created by LesionTracker installer points to http://localhost:8042 in your default browser.
+
+#### Upload a study into Orthanc using Orthanc Explorer   
+
+1. Click **Upload** button at the top-right of Orthanc Explorer and you will be brought to the upload page.
+2. Select the DICOM files and drag those files into Orthanc Explorer.
+3. Click **Start the Upload** and wait until the upload is complete.
+4. Click **Patients** to view the uploaded study.  
+
+#### Delete a study from Orthanc using Orthanc Explorer   
+
+1. Click **Patients** to view the uploaded patients.
+2. Select a patient and select a study of the patient.
+3. Select **Delete this study** in the Interact menu.   
+
+### LesionTracker   
+
+LesionTracker mainly consists of 3 pages:
+1. Login
+2. Study List
+3. Viewer
+
+### 1. Login   
+
+LesionTracker requires authentication to access the viewer. 
+If you are already a registered user, enter Your Email and Password and click **Sign In**  
+
+#### Register An Account   
+
+If you are a new user, click **Need An Account** and fill the all fields and click **Join Now**
+
+<!-- (Add Need an Account page screenshot) -->
+
+Note: There is a Test Drive button on the top-right of Login page. Test Drive is used to skip registration process and allows to use LesionTracker with a test account. This will be removed in the next versions.
+
+#### Forgot Password   
+
+To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.
+<!-- (Add Forgot Password page screenshot) -->  
+
+
+### 2. Study List  
+
+You will be redirected to Study List after the login.  
+1. Study List allows to sort each column. To sort studies, click the desired column header.  
+2. Study List is filterable for each column and you can filter by more than one column by typing in the column field. To filter a column, type the text in the desired column header field and press Enter.   
+3. Pagination is provided for the Study List at the bottom of the page. You can change the number of rows per page or the current page.   
+<!-- (Add Study List screenshot by bordering sections) -->
