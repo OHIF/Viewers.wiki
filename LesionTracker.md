@@ -87,10 +87,21 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 
 #### Upload a study into Orthanc using Orthanc Explorer   
 
-1. Click **Upload** button at the top-right of Orthanc Explorer and you will be brought to the upload page.
-2. Select the DICOM files and drag those files into Orthanc Explorer.
-3. Click **Start the Upload** and wait until the upload is complete.
+1. Click **Upload** button at the top-right of Orthanc Explorer and you will be brought to the upload page.   
+
+![Upload](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Orthanc_Upload.png)   
+
+2. Select the DICOM files and drag those files into Orthanc Explorer.   
+
+![Drag and Drop Studies](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Orthanc_Drag_and_Drop.png)   
+
+3. Click **Start the Upload** and wait until the upload is complete.   
+
+![Start the Upload](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Start_Upload.png)   
+
 4. Click **Patients** to view the uploaded study.  
+
+![Upload Result](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Orthanc_Upload_Result.png)   
 
 #### Delete a study from Orthanc using Orthanc Explorer   
 
