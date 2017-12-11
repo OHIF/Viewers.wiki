@@ -36,3 +36,9 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 4. Select Apps&features from the left pane.
 5. Find the LesionTracker in programs list and click LesionTracker, then click the Uninstall.  
 6. Click Uninstall from the LesionTracker Setup dialog.  
+
+When the uninstallation is done, the uninstallation will remove;
+* Prerequisites: MongoDB, nodejs and Orthanc Server  
+* The project folder, OHIF from C:\Program Files  
+* Background Services: LesionTracker Server, MongoDB and Orthanc services  
+* Shortcuts: LesionTracker and Orthanc Server shortcuts on the Desktop  
