@@ -94,9 +94,17 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 
 #### Delete a study from Orthanc using Orthanc Explorer   
 
-1. Click **Patients** to view the uploaded patients.
-2. Select a patient and select a study of the patient.
+1. Select a patient fro Patients list.   
+
+![Select Patient](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Orthanc_Delete_Select_Patient.png)   
+
+2. Select a study of the patient.   
+
+![Select Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Orthanc_Delete_Select_Study.png)   
+
 3. Select **Delete this study** in the Interact menu.   
+
+![Delete Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Delete_Study.png)   
 
 
 
