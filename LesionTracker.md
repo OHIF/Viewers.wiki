@@ -5,7 +5,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 1. After you have obtained the latest version of LesionTracker installer, double-click the installer to install the application.
 2. When you start the installer, setup wizard will pop up.
 3. Click Install to start the installation.
-4. LesionTracker will install prerequisites if they do not exist before installing LesionTracker
+4. LesionTracker will install prerequisites if they do not exist before installing the application.  
 5. Click the Next if you accept the installation.
 6. Read the license agreement, and if you agree, click **I accept the terms in the license agreement** and then click the Next.
 7. Select a location to install LesionTracker and click the Next to continue.
@@ -29,22 +29,24 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
     * **Turn On Auto Services.exe:** Configures not to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.  
 
 
-#### Windows 10 Uninstallation
+#### Windows 10 Uninstallation   
+
 1. Open the Start Menu.  
 2. Click Settings.  
 3. Click System on the Settings menu. 
-4. Select Apps&features from the left pane.
+4. Select Apps&features from the left pane.  
 5. Find the LesionTracker in programs list and click LesionTracker, then click the Uninstall.  
 6. Click Uninstall from the LesionTracker Setup dialog.  
 
-When the uninstallation is done, the uninstallation will remove;
+When the uninstallation is done, the uninstallation will remove;  
+
 * Prerequisites: MongoDB, nodejs and Orthanc Server  
 * The project folder, OHIF from C:\Program Files  
 * Background Services: LesionTracker Server, MongoDB and Orthanc services  
 * Shortcuts: LesionTracker and Orthanc Server shortcuts on the Desktop  
 
 
-### Manage Studies in Orthanc
+### Manage Studies in Orthanc  
 Orthanc is an open-source, simple and powerful standalone DICOM server which eases DICOM scripting and data management for clinical routine and medical research. LesionTracker installer installs Orthanc as a service and runs automatically in the background. Orthanc serves a web interface, Orthanc Explorer, and it can be accessed through http://localhost:8042 in your web browser or Orthanc Server shortcut which is created by LesionTracker installer points to http://localhost:8042 in your default browser.
 
 #### Upload a study into Orthanc using Orthanc Explorer   
@@ -64,10 +66,10 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 
 ## LesionTracker   
 
-LesionTracker mainly consists of 3 pages:
-1. Login
-2. Study List
-3. Viewer
+LesionTracker mainly consists of 3 pages:   
+1. Login  
+2. Study List  
+3. Viewer  
 
 ### 1. Login   
 
@@ -78,13 +80,13 @@ If you are already a registered user, enter Your Email and Password and click **
 
 If you are a new user, click **Need An Account** and fill the all fields and click **Join Now**
 
-<!-- (Add Need an Account page screenshot) -->
+<!-- (Add Need an Account page screenshot) -->   
 
 Note: There is a Test Drive button on the top-right of Login page. Test Drive is used to skip registration process and allows to use LesionTracker with a test account. This will be removed in the next versions.
 
 #### Forgot Password   
 
-To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.
+To reset the password, enter Your Email and click **Send Reminder**. An email that includes a link to reset your password will be sent to your email address.   
 <!-- (Add Forgot Password page screenshot) -->  
 
 
