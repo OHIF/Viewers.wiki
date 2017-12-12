@@ -375,44 +375,52 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
 1. Associate a study with Follow-up timepoint then double-click Follow-up study. Follow-up and Baseline studies will be displayed in 1x2 layout and Baseline study will show the image which includes the first target measurement as default. 
 2. Measurements in the Follow-up must be created in the same order as they were on Baseline.   
 
-![Compare Mode](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CompareMode.png)   
+   ![Compare Mode](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CompareMode.png)   
    
-   #### 3.5.1. Comparison   
+&nbsp; &nbsp; **3.5.1. Comparison**   
 
-   Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
-        <!-- (Add Comparison tab screenshot) -->   
-   #### 3.5.2. Key Timepoints   
-    
-   Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
-            <!-- (Add Key Timepoints tab screenshot) -->   
+&nbsp; &nbsp; Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
    
-   #### 3.5.3. Image Review   
-    
-   To compare the lesions in Baseline and Follow-up, click the lesion record in the Measurements table. The recorded lesions will be displayed on the Baseline and Follow-up images
+![Comparison](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Comparison.png)   
+
+&nbsp; &nbsp; **3.5.2. Key Timepoints**   
+
+&nbsp; &nbsp; Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
+
+![Key Timepoints](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Key_Timepoints.png)   
    
-   #### 3.5.4. Stack Scroll Tool   
+&nbsp; &nbsp; **3.5.3. Image Review**   
     
-   To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
+&nbsp; &nbsp; To compare the lesions in Baseline and Follow-up, click the lesion record in the Measurements table. The recorded lesions will be displayed on the Baseline and Follow-up images
+   
+&nbsp; &nbsp; **3.5.4. Stack Scroll Tool**  
+    
+&nbsp; &nbsp; To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
         <!-- (Add Stack Scroll Tool screenshot) -->   
 
-   #### 3.5.5. Assessment Progress 
+&nbsp; &nbsp; **3.5.5. Assessment Progress** 
    
-   Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
+&nbsp; &nbsp; Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
+
+![Assessment Progress](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Assessment_Progress.png)   
 
    #### 3.6. HUD Panel   
 
    To have a quick view of the Measurements table, click HUD button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
-     <!-- (Add HUD Panel screenshot) -->   
+
+![HUD Panel](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_HUD_Panel.png)     
      
    Note: HUD button is available if the study is associated with a timepoint.     
 
-     
+
+
 #### 3.7. Additional Tools
 
 #### 3.7.1. Temp Tool   
 
 To check the size of a lesion without adding to the Measurements table, select Temp Tool.  
-     <!-- (Add Templ Tool screenshot) -->   
+     
+![Temp Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Temp_Tool.png)      
 
 #### 3.7.2. Reset Tool   
 
@@ -422,17 +430,25 @@ To reset the geometric orientation, position and magnification of the image in t
 
 To rotate the image in the active image viewer 90 degree clockwise, click More button and select Rotate Right Tool.     
 
+![Rotate Right](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Rotate_Right.png)      
+
 #### 3.7.4. Flip H Tool   
 
 To flip the image in the active image viewer horizontally, click More button and select Flip H Tool.  
+
+![FlipH](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipH.png)      
  
 #### 3.7.5. Flip V Tool   
 
 To flip the image in the active image viewer vertically, click More button and select Flip V Tool.  
 
+![FlipV](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipV.png)      
+
 #### 3.7.6. Invert Tool   
 
-To flip the image in the active image viewer, click More button and select Invert Tool.
+To flip the image in the active image viewer, click More button and select Invert Tool.  
+
+![Invert](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Invert.png)      
 
 #### 3.7.7. Magnify Tool   
 
@@ -441,12 +457,16 @@ Magnify Tool allows to zoom in a part of the image without changing zoom level o
 1. Click More button and select Magnify Tool.   
 2. Click and drag around the imahe with the left mouse button.  
 
+![Magnify](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Magnify.png)      
+
 #### 3.7.8. Ellipse Tool   
 
 Ellipse Tool allows you to draw elliptical annotation with mean and standard deviation values.
 
 1. Click More button and select Ellipse Tool then click on the image.   
-2. Hold, move and release the mouse button to create the annotation.     
+2. Hold, move and release the mouse button to create the annotation.    
+
+![Ellipse](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Ellipse.png)       
 
 #### 3.7.9. Download   
 
