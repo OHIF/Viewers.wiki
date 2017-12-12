@@ -32,14 +32,16 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 ![Finish](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Finish.png)   
 
-10. When installation is done,
+10. When the installation is done,
 * You will see the final dialog which gives the URLs to connect to LesionTracker viewer and Orthanc Server. 
+
     * It will launch computer's default browser and display LesionTracker image viewer if you click 'http://localhost:3000'
-    * It will launch computer's default browser and enables to upload studies to Orthanc Server if you click 'http://localhost:8042'.   
+    * It will launch computer's default browser and enables to upload studies to Orthanc Server if you click 'http://localhost:8042'   
 
 ![Final](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Final.png)   
     
-* Also, LesionTracker installer will create two shortcuts named LesionTracker and Orthanc Server on the Desktop.
+* Also, LesionTracker installer will create two shortcuts named LesionTracker and Orthanc Server on the Desktop.   
+
     * It will launch computer's default browser and display LesionTracker image viewer if you click LesionTracker application on the Desktop.
     * It will launch computer's default browser and enables to upload studies to Orthanc Server if you click Orthanc Server application.   
 
@@ -50,12 +52,13 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 ![Installation Successful](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Successful.png)   
 
 12. After the installation is completed,
-* You can find the project folder in C:\Program Files\OHIF\LesionTracker if you use default installation location.
-* You will find 4 program executables in the project folder:
+* You can find the project folder in C:\Program Files\OHIF\LesionTracker if you use the default installation location.
+* You will find 4 program executables in the project folder:   
+
     * **Start Services.exe:** Starts LesionTracker, MongoDB and Orthanc services manually.
     * **Stop Services.exe:** Stops LesionTracker, MongoDB and Orthanc services manually.
-    * **Turn Off Auto Services.exe:** Configures to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.
-    * **Turn On Auto Services.exe:** Configures not to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.  
+    * **Turn Off Auto Services.exe:** Configures not to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.
+    * **Turn On Auto Services.exe:** Configures to start LesionTracker, MongoDB and Orthanc services automatically when Windows starts up.  
 
 ![Services](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Services.png)   
 
