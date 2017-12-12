@@ -316,12 +316,13 @@ Note: Measurements button is available if the study is associated with a timepoi
 
 1. To make a lesion completely resolved, click Target Tool and select CR Target from Target Tool pop up.   
 
-![CR Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_CR.png)   
+   ![CR Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_CR.png)   
 
 #### 3.4.3. UN Target Tool   
 
-1. To mark a lesion as unknown, click Target Tool and select UN Target from Target Tool pop up.   
-![UN Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_UN.png)   
+1. To mark a lesion as unknown, click Target Tool and select UN Target from Target Tool pop up. 
+  
+   ![UN Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_UN.png)   
     
 #### 3.4.4. Non-Target Tool   
 
@@ -361,10 +362,11 @@ A PDF file which includes target and non-target measurements with annotated imag
 There a couple of ways to save changes:
 1. Click Save button at the top-right of the workspace.   
 
-![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save1.png)   
+   ![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save1.png)   
 
 2. Click Study list to save changes and go back to Study List.  
-![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save2.png)   
+
+   ![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save2.png)   
 
 #### 3.5. Timepoint Comparison   
 
