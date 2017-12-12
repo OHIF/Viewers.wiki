@@ -472,7 +472,7 @@ To flip the image in the active image viewer, click More button and select Inver
 Magnify Tool allows to zoom in a part of the image without changing zoom level of the whole image.  
 
 1. Click More button and select Magnify Tool.   
-2. Click and drag around the imahe with the left mouse button.  
+2. Click and drag around the image with the left mouse button.  
 
 ![Magnify](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Magnify.png)      
 
@@ -499,7 +499,7 @@ To save the screenshot of the current active viewport by setting image sizes:
 CINE Tool allows to stack through images in the active viewport.  
 
 1. Click More button and click CINE Tool. The CINE dialog will pop up.  
-2. Click the desired media options.  
+2. Click the desired media options from the CINE dialog.  
 
 ![CINE](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CINE.png)       
 
@@ -519,7 +519,7 @@ To open Configuration menu, click Configuration menu icon at the top-right of th
 #### 2. Themes   
 
 1. To modify the colors in the viewer, select Themes from Configuration menu.  
-2. Select a theme Click Apply to change the theme.
+2. Select a theme then click **Apply theme** to change the theme.
      
 ![Themes](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Themes.png)        
 
@@ -543,11 +543,14 @@ To view User Preferences dialog, select Preferences on the Configuration menu. U
    
    &nbsp; &nbsp; There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
      
-![Window W/L](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Window_WL.png)   
+![Window W/L](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_WL_Presets.png)   
 
 #### 5. Change Password   
 
-To Change Password, click Configuration menu icon at the top-right of the workspace then select Change Password.   
+To change password: 
+
+1. Click Configuration menu icon at the top-right of the workspace then select Change Password.   
+2. Enter your password and click **Change Password**
 
 ![Change Password](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Change_Password.png)   
 
