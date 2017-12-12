@@ -475,6 +475,8 @@ To save the screenshot of the current active viewport by setting image sizes:
 1. Click More button and click Download tool.  
 2. Set image name and sizes and click Download. 
 
+![Download](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Download.png)       
+
 #### 3.7.10. CINE Tool  
 
 CINE Tool allows to stack through images in the active viewport.  
@@ -482,26 +484,33 @@ CINE Tool allows to stack through images in the active viewport.
 1. Click More button and click CINE Tool. The CINE dialog will pop up.  
 2. Click the desired media options.  
 
+![CINE](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CINE.png)       
+
 ### Configuration   
 
 To open Configuration menu, click Configuration menu icon at the top-right of the workspace.   
+
+![Configuration Menu](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Configuration_Menu.png)       
 
 #### 1. Audit Trails   
 
 1. To view Audit Trails, select View Audit Log from Configuration menu. 
 2. To filter audit logs for a column or multiple columns, type or select in the related column or columns.
-     <!-- (Add Audit Log dialog screenshot) -->   
+     
+![Audit Trails](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Audit_Trails.png)        
 
 #### 2. Themes   
 
 1. To modify the colors in the viewer, select Themes from Configuration menu.  
 2. Select a theme Click Apply to change the theme.
-     <!-- (Add Audit Log dialog screenshot) -->   
+     
+![Themes](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Themes.png)        
 
 #### 3. Server Information   
 
 LesionTracker supports configuration of multiple servers and allows to switch between them. To configure the servers, click Server Information on the Configuration Menu.   
-    <!-- (Add Server Information screenshot) -->   
+    
+![Server Information](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Server_Info.png)        
 
 #### 4. Preferences   
 
@@ -520,7 +529,8 @@ To view User Preferences dialog, select Preferences on the Configuration menu. U
 #### 5. Change Password   
 
 To Change Password, click Configuration menu icon at the top-right of the workspace then select Change Password.   
-     <!-- (Add Change Password screenshot) -->   
+
+![Change Password](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Change_Password.png)   
 
 #### 6. Logout   
 
