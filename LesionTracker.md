@@ -376,34 +376,35 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
 2. Measurements in the Follow-up must be created in the same order as they were on Baseline.   
 
 ![Compare Mode](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CompareMode.png)   
-    
-    #### 3.5.1. Comparison   
-    Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
-        <!-- (Add Comparison tab screenshot) -->   
-
-    #### 3.5.2. Key Timepoints   
-    
-    Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
-            <!-- (Add Key Timepoints tab screenshot) -->   
-    
-    #### 3.5.3. Image Review   
-    
-    To compare the lesions in Baseline and Follow-up, click the lesion record in the Measurements table. The recorded lesions will be displayed on the Baseline and Follow-up images
    
-    #### 3.5.4. Stack Scroll Tool   
+   #### 3.5.1. Comparison   
+
+   Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
+        <!-- (Add Comparison tab screenshot) -->   
+   #### 3.5.2. Key Timepoints   
     
-    To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
+   Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
+            <!-- (Add Key Timepoints tab screenshot) -->   
+   
+   #### 3.5.3. Image Review   
+    
+   To compare the lesions in Baseline and Follow-up, click the lesion record in the Measurements table. The recorded lesions will be displayed on the Baseline and Follow-up images
+   
+   #### 3.5.4. Stack Scroll Tool   
+    
+   To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
         <!-- (Add Stack Scroll Tool screenshot) -->   
 
-    #### 3.5.5. Assessment Progress 
-    Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
+   #### 3.5.5. Assessment Progress 
+   
+   Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
 
-#### 3.6. HUD Panel   
+   #### 3.6. HUD Panel   
 
-To have a quick view of the Measurements table, click HUD button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
+   To have a quick view of the Measurements table, click HUD button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
      <!-- (Add HUD Panel screenshot) -->   
      
- Note: HUD button is available if the study is associated with a timepoint.     
+   Note: HUD button is available if the study is associated with a timepoint.     
 
      
 #### 3.7. Additional Tools
