@@ -516,15 +516,15 @@ LesionTracker supports configuration of multiple servers and allows to switch be
 
 To view User Preferences dialog, select Preferences on the Configuration menu. User Preferences dialog includes a couple of tabs:   
 
-     **1. Keyboard Shortcuts**  
-
-     There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
+   &nbsp; &nbsp; **1. Keyboard Shortcuts**  
+    
+   &nbsp; &nbsp; There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
 
 ![Keyboard Shortcuts](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Keyboard_Shortcuts.png)   
 
-     **2. Window W/L**   
-
-     There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
+   &nbsp; &nbsp; **2. Window W/L**   
+   
+   &nbsp; &nbsp; There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
      
 ![Window W/L](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Window_WL.png)   
 
