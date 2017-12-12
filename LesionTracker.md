@@ -319,7 +319,7 @@ Note: Measurements button is available if the study is associated with a timepoi
 ![Target Label](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Label.png)   
 
 4. To resize the measurement, hover the mouse over the end points of the target then click and drag.   
-5. To rename the lesion, click the lesion number in the Measurements table then click Relabel.   
+5. To rename the lesion, click the lesion number in the Measurements table then click Rename.   
 
 ![Rename Target](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Rename.png)   
 
@@ -364,22 +364,22 @@ Any lesion that will conflict with Response Criteria for RECIST 1.1 will be flag
 
 #### 3.4.7. Reports
 
-To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. 
+1. To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. 
 
 ![Generate PDF](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Generate_Report.png)   
 
-A PDF file which includes target and non-target measurements with annotated image snapshots will be created.  
+2. A PDF file which includes target and non-target measurements with annotated image snapshots will be created.  
 
 ![Report PDF](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Report_PDF.png)   
     
 #### 3.4.8. Save   
 
 There a couple of ways to save changes:
-1. Click Save button at the top-right of the workspace.   
+1. Click **Save** button at the top-right of the workspace.   
 
    ![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save1.png)   
 
-2. Click Study list to save changes and go back to Study List.  
+2. Click **Study list** to save changes and go back to Study List.  
 
    ![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save2.png)   
 
@@ -440,6 +440,8 @@ To check the size of a lesion without adding to the Measurements table, select T
 #### 3.7.2. Reset Tool   
 
 To reset the geometric orientation, position and magnification of the image in the active image viewer, click More button and select Reset Tool.  
+
+   ![Reset](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Reset.png)   
 
 #### 3.7.3. Rotate Right Tool   
 
