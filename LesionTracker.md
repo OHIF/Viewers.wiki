@@ -7,28 +7,28 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 ![Installer Initial](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Initial.png)  
 
-3. Click Install to start the installation.
+3. Click **Install** to start the installation.
 4. LesionTracker will install prerequisites if they do not exist before installing the application.  
 
 ![Prerequisites](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Prerequisites.png)   
 
-5. Click the Next if you accept the installation.  
+5. Click the **Next** if you accept the installation.  
 
 ![After Prerequisites](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_After_Prerequisites.png)   
 
-6. Read the license agreement, and if you agree, click **I accept the terms in the license agreement** and then click the Next.   
+6. Read the license agreement, and if you agree, click **I accept the terms in the license agreement** and then click the **Next**.   
 
 ![License Aggrement](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_License_Aggrement.png)   
 
-7. Select a location to install LesionTracker and click the Next to continue.   
+7. Select a location to install LesionTracker and click the **Next** to continue.   
 
 ![Select Location](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Select_Location.png)   
 
-8. Click the Install to start the installation.   
+8. Click the **Install** to start the installation.   
 
 ![Launch Installation](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Installation.png)   
 
-9. Click Finish to complete the installation.  
+9. Click **Finish** to complete the installation.  
 
 ![Finish](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Finish.png)   
 
@@ -47,7 +47,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 ![Desktop Shortcuts](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Desktop_Shortcuts.png)   
 
-11. Click the Done and Close to close the installation window.   
+11. Click the **Done** and **Close** to close the installation window.   
 
 ![Installation Successful](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Successful.png)   
 
@@ -68,14 +68,14 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 #### Windows 10 Uninstallation   
 
 1. Open the Start Menu.  
-2. Click Settings.  
-3. Click Apps on the Settings menu. 
-4. Select Apps & features from the left panel.  
-5. Find the LesionTracker in programs list and click LesionTracker, then click the Uninstall.  
+2. Click **Settings**.  
+3. Click **Apps** on the Settings menu. 
+4. Select **Apps & features** from the left panel.  
+5. Find the LesionTracker in programs list and click LesionTracker, then click the **Uninstall**.  
 
 ![Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Uninstall.png)   
 
-6. Click Uninstall from the LesionTracker Setup dialog.  
+6. Click **Uninstall** from the LesionTracker Setup dialog.  
 
 ![Launch Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Uninstall.png)   
 
@@ -178,32 +178,32 @@ When you right-click on the study row, Study Context Menu will pop up. Study Con
 There are a couple of ways to view a study:    
 
 * Simply double-click on the study row   
-* Select View option on the Study Context Menu, then you will be redirected to Viewer page.
+* Select **View** option on the Study Context Menu, then you will be redirected to Viewer page.
 
 ![View Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Study.png)   
 
 #### 2. Timepoint Association   
 
-1. To link a study with a timepoint, right-click on the study row and select Associate option on the Study Context Menu. You will see Study Association dialog.
+1. To link a study with a timepoint, right-click on the study row and select **Associate** option on the Study Context Menu. You will see Study Association dialog.
 2. To link multiple studies at the same time, hold Shift key and select studies you would like to associate, then right-click and select Associate on the Study Context Menu
 
 ![Select Associate](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Select_Associate.png)   
 
 #### 2.1. Study Association Dialog   
 
-Study Association dialog allows you to select and unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click Save to save association.
+Study Association dialog allows you to select and unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click **Save** to save association.
 
 ![Association Dialog](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Association_Dialog.png)   
 
 #### 3. Remove Timepoint Association   
 
-To unlink a timepoint association with a study, right-click on the study row and select Remove Association option on the Study Context Menu. Remove Association will be disabled if the study is already dissociated.  
+To unlink a timepoint association with a study, right-click on the study row and select **Remove Association** option on the Study Context Menu. Remove Association will be disabled if the study is already dissociated.  
 
 ![Remove Associate](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Remove_Associate.png)   
 
 #### 4. View Series Details   
 
-To view details of related series, right-click on the study row and select View Series Details option on the Study Context Menu, then Series Details dialog will pop up. Series Details dialog gives a summary of the selected study.  
+To view details of related series, right-click on the study row and select **View Series Details** option on the Study Context Menu, then Series Details dialog will pop up. Series Details dialog gives a summary of the selected study.  
 
 ![View Series Details](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Series_Details.png)   
 
@@ -246,7 +246,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
         
     * **Studies Panel** 
  
-        Studies Panel at the left side of the workspace allows you to change studies and series. Click Studies button to toggle Studies Panel. You can view images in two ways:   
+        Studies Panel at the left side of the workspace allows you to change studies and series. Click **Studies** button to toggle Studies Panel. You can view images in two ways:   
         
         1. Double-click the desired series thumbnail.   
         2. Drag and drop the desired series thumbnail on the image viewer.   
@@ -257,7 +257,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
 
     There are a couple of ways to zoom the image:
    
-    1. Select Zoom Tool and down on the image with the left mouse button.
+    1. Select **Zoom Tool** and down on the image with the left mouse button.
     2. Down on the image the right mouse button without selecting Zoom Tool.  
     
     ![Zoom](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Studies_Panel.png)   
@@ -266,7 +266,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
 
     There are a couple of ways to change the window/level of the image:   
 
-    1. Select Levels Tool and drag on the image with the left mouse button. Dragging up decreases the level and dragging left decreases the window width.   
+    1. Select **Levels Tool** and drag on the image with the left mouse button. Dragging up decreases the level and dragging left decreases the window width.   
 
     ![Window W/L](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_WL.png)   
 
@@ -277,7 +277,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
 * **Pan Tool**  
 
     There are a couple of ways to pan the image:
-    1. Select Pan Tool and move the image around the screen with the left mouse button.  
+    1. Select **Pan Tool** and move the image around the screen with the left mouse button.  
     2. Move the image around the screen with the middle mouse button without selecting Pan Tool.
     
     ![Pan Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Pan.png)   
@@ -293,23 +293,23 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
 
 #### 3.3. Response Criteria  
 
-LesionTracker supports Conformance Checks for RECIST 1.1 and click Trial to view Response Criteria details.  
+LesionTracker supports Conformance Checks for RECIST 1.1 and click **Trial** to view Response Criteria details.  
  
-Note: Trial button is available if the study is associated with a timepoint.     
+_Note:_ Trial button is available if the study is associated with a timepoint.     
 
 ![Response Criteria](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Response_Criteria.png)   
 
 #### 3.4. Measurements   
 
-To view measurements and manipulate the lesions, click Measurements button at the top-right of the workspace. The Measurements table will be displayed at the right side of the workspace. To hide the Measurements the table, click Measurements button.   
+To view measurements and manipulate the lesions, click **Measurements** button at the top-right of the workspace. The Measurements table will be displayed at the right side of the workspace. To hide the Measurements the table, click Measurements button.   
 
-Note: Measurements button is available if the study is associated with a timepoint.     
+_Note:_ Measurements button is available if the study is associated with a timepoint.     
 
 ![Measurements](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Measurements.png)   
 
 #### 3.4.1. Target Tool      
 
-1. To create a target, select Target Tool and click on the image.  
+1. To create a target, select **Target Tool** and click on the image.  
 2. Hold, drag and release the mouse button to create the target.   
 
 ![Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target.png)   
@@ -329,24 +329,24 @@ Note: Measurements button is available if the study is associated with a timepoi
     
 #### 3.4.2. CR Target Tool   
 
-1. To make a lesion completely resolved, click Target Tool and select CR Target from Target Tool pop up.   
+1. To make a lesion completely resolved, click Target Tool and select **CR Target** from Target Tool pop up.   
 
    ![CR Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_CR.png)   
 
 #### 3.4.3. UN Target Tool   
 
-1. To mark a lesion as unknown, click Target Tool and select UN Target from Target Tool pop up. 
+1. To mark a lesion as unknown, click Target Tool and select ** UN Target** from Target Tool pop up. 
   
    ![UN Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_UN.png)   
     
 #### 3.4.4. Non-Target Tool   
 
-1. To create a non-target, select Non-Target Tool and click on the image.   
+1. To create a non-target, select **Non-Target Tool** and click on the image.   
 2. Hold, drag and release the mouse button to create a non-target.   
 
 ![Non-Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_NonTarget_Tool.png)   
 
-3. Select Lesion Location and Lesion Location Response then click Confirm.   
+3. Select Lesion Location and Lesion Location Response then click **Confirm**.   
 
 ![Non-Target Select Location](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_NonTarget_Select_Location.png)   
     
@@ -364,7 +364,7 @@ Any lesion that will conflict with Response Criteria for RECIST 1.1 will be flag
 
 #### 3.4.7. Reports
 
-1. To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. 
+1. To generate reports of measurements, click **Generate Report** button at the bottom of the Measurements table. 
 
 ![Generate PDF](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Generate_Report.png)   
 
@@ -394,13 +394,13 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
    
 &nbsp; &nbsp; **3.5.1. Comparison**   
 
-&nbsp; &nbsp; Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
+&nbsp; &nbsp; **Comparison** tab in the Measurements table allows you to display lesions in the timepoint compared.      
    
 ![Comparison](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Comparison.png)   
 
 &nbsp; &nbsp; **3.5.2. Key Timepoints**   
 
-&nbsp; &nbsp; Key Timepoints tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
+&nbsp; &nbsp; **Key Timepoints** tab in the Measurements table allows you to display the lesions by the timepoints at the same time.   
 
 ![Key Timepoints](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Key_Timepoints.png)   
    
@@ -410,7 +410,7 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
    
 &nbsp; &nbsp; **3.5.4. Stack Scroll Tool**  
     
-&nbsp; &nbsp; To scroll between two series synchronously, click More button and select Stack Scroll Tool.   
+&nbsp; &nbsp; To scroll between two series synchronously, click More button and select **Stack Scroll Tool**.   
         <!-- (Add Stack Scroll Tool screenshot) -->   
 
 &nbsp; &nbsp; **3.5.5. Assessment Progress** 
@@ -421,7 +421,7 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
 
    #### 3.6. HUD Panel   
 
-   To have a quick view of the Measurements table, click HUD button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
+   To have a quick view of the Measurements table, click **HUD** button at the top-right of the workspace. You can easily move and resize the HUD Panel on the workspace.   
 
 ![HUD Panel](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_HUD_Panel.png)     
      
@@ -433,37 +433,37 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
 
 #### 3.7.1. Temp Tool   
 
-To check the size of a lesion without adding to the Measurements table, select Temp Tool.  
+To check the size of a lesion without adding to the Measurements table, select **Temp Tool**.  
      
 ![Temp Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Temp_Tool.png)      
 
 #### 3.7.2. Reset Tool   
 
-To reset the geometric orientation, position and magnification of the image in the active image viewer, click More button and select Reset Tool.  
+To reset the geometric orientation, position and magnification of the image in the active image viewer, click More button and select **Reset Tool**.  
 
    ![Reset](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Reset.png)   
 
 #### 3.7.3. Rotate Right Tool   
 
-To rotate the image in the active image viewer 90 degree clockwise, click More button and select Rotate Right Tool.     
+To rotate the image in the active image viewer 90 degree clockwise, click More button and select **Rotate Right Tool**.     
 
 ![Rotate Right](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Rotate_Right.png)      
 
 #### 3.7.4. Flip H Tool   
 
-To flip the image in the active image viewer horizontally, click More button and select Flip H Tool.  
+To flip the image in the active image viewer horizontally, click More button and select **Flip H Tool**.  
 
 ![FlipH](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipH.png)      
  
 #### 3.7.5. Flip V Tool   
 
-To flip the image in the active image viewer vertically, click More button and select Flip V Tool.  
+To flip the image in the active image viewer vertically, click More button and select **Flip V Tool**.  
 
 ![FlipV](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipV.png)      
 
 #### 3.7.6. Invert Tool   
 
-To flip the image in the active image viewer, click More button and select Invert Tool.  
+To flip the image in the active image viewer, click More button and select **Invert Tool**.  
 
 ![Invert](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Invert.png)      
 
@@ -471,7 +471,7 @@ To flip the image in the active image viewer, click More button and select Inver
 
 Magnify Tool allows to zoom in a part of the image without changing zoom level of the whole image.  
 
-1. Click More button and select Magnify Tool.   
+1. Click More button and select **Magnify Tool**.   
 2. Click and drag around the image with the left mouse button.  
 
 ![Magnify](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Magnify.png)      
@@ -480,7 +480,7 @@ Magnify Tool allows to zoom in a part of the image without changing zoom level o
 
 Ellipse Tool allows you to draw elliptical annotation with mean and standard deviation values.
 
-1. Click More button and select Ellipse Tool then click on the image.   
+1. Click More button and select **Ellipse Tool** then click on the image.   
 2. Hold, move and release the mouse button to create the annotation.    
 
 ![Ellipse](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Ellipse.png)       
@@ -489,7 +489,7 @@ Ellipse Tool allows you to draw elliptical annotation with mean and standard dev
 
 To save the screenshot of the current active viewport by setting image sizes:
 
-1. Click More button and click Download tool.  
+1. Click More button and click **Download Tool**.  
 2. Set image name and sizes and click Download. 
 
 ![Download](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Download.png)       
@@ -498,7 +498,7 @@ To save the screenshot of the current active viewport by setting image sizes:
 
 CINE Tool allows to stack through images in the active viewport.  
 
-1. Click More button and click CINE Tool. The CINE dialog will pop up.  
+1. Click More button and click **CINE Tool**. The CINE dialog will pop up.  
 2. Click the desired media options from the CINE dialog.  
 
 ![CINE](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CINE.png)       
@@ -511,27 +511,27 @@ To open Configuration menu, click Configuration menu icon at the top-right of th
 
 #### 1. Audit Trails   
 
-1. To view Audit Trails, select View Audit Log from Configuration menu. 
+1. To view Audit Trails, select **View Audit Log** on the Configuration menu. 
 2. To filter audit logs for a column or multiple columns, type or select in the related column or columns.
      
 ![Audit Trails](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Audit_Trails.png)        
 
 #### 2. Themes   
 
-1. To modify the colors in the viewer, select Themes from Configuration menu.  
+1. To modify the colors in the viewer, select **Themes** from Configuration menu.  
 2. Select a theme then click **Apply theme** to change the theme.
      
 ![Themes](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Themes.png)        
 
 #### 3. Server Information   
 
-LesionTracker supports configuration of multiple servers and allows to switch between them. To configure the servers, click Server Information on the Configuration Menu.   
+LesionTracker supports configuration of multiple servers and allows to switch between them. To configure the servers, click **Server Information** on the Configuration Menu.   
     
 ![Server Information](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Server_Info.png)        
 
 #### 4. Preferences   
 
-To view User Preferences dialog, select Preferences on the Configuration menu. User Preferences dialog includes a couple of tabs:   
+To view User Preferences dialog, select **Preferences** on the Configuration menu. User Preferences dialog includes a couple of tabs:   
 
    &nbsp; &nbsp; **1. Keyboard Shortcuts**  
     
@@ -549,14 +549,15 @@ To view User Preferences dialog, select Preferences on the Configuration menu. U
 
 To change password: 
 
-1. Click Configuration menu icon at the top-right of the workspace then select Change Password.   
+1. Click Configuration menu icon at the top-right of the workspace then select **Change Password**    
 2. Enter your password and click **Change Password**
 
 ![Change Password](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Change_Password.png)   
 
 #### 6. Logout   
 
-To Logout, click Logout on the Configuration menu.   
+To logout, click **Logout** on the Configuration menu.   
+
 ![Logout](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Logout.png)   
 
 
