@@ -63,6 +63,8 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 ![Services](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Services.png)   
 
 
+
+
 #### Windows 10 Uninstallation   
 
 1. Open the Start Menu.  
@@ -85,6 +87,7 @@ When the uninstallation is done, the uninstallation will remove;
 * Shortcuts: LesionTracker and Orthanc Server shortcuts on the Desktop  
 
 
+
 ### Manage Studies in Orthanc  
 Orthanc is an open-source, simple and powerful standalone DICOM server which eases DICOM scripting and data management for clinical routine and medical research. LesionTracker installer installs Orthanc as a service and runs automatically in the background. Orthanc serves a web interface, Orthanc Explorer, and it can be accessed through http://localhost:8042 in your web browser or Orthanc Server shortcut which is created by LesionTracker installer points to http://localhost:8042 in your default browser.
 
@@ -104,11 +107,13 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 
 4. Click **Patients** to view the uploaded study.  
 
-![Upload Result](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Upload_Result.png)   
+![Upload Result](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Upload_Result.png)  
+
+
 
 #### Delete a study from Orthanc using Orthanc Explorer   
 
-1. Select a patient fro Patients list.   
+1. Select a patient from Patients list.   
 
 ![Select Patient](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Delete_Select_Patient.png)   
 
@@ -119,6 +124,7 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 3. Select **Delete this study** in the Interact menu.   
 
 ![Delete Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Delete_Study.png)   
+
 
 
 
@@ -161,13 +167,18 @@ You will be redirected to Study List after the login.
 
 ![Study List](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_StudyList.png)   
 
+
+
 #### Study Context Menu   
 
 When you right-click on the study row, Study Context Menu will pop up. Study Context Menu includes operations in the study level.
 
 #### 1. View a Study   
 
-To view a study, simply double-click on the study row or select View option on the Study Context Menu, then you will be redirected to Viewer page.
+There are a couple of ways to view a study:    
+
+* Simply double-click on the study row   
+* Select View option on the Study Context Menu, then you will be redirected to Viewer page.
 
 ![View Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Study.png)   
 
@@ -180,7 +191,7 @@ To view a study, simply double-click on the study row or select View option on t
 
 #### 2.1. Study Association Dialog   
 
-Study Association dialog allows you to select/unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click Save to save association.
+Study Association dialog allows you to select and unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click Save to save association.
 
 ![Association Dialog](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Association_Dialog.png)   
 
@@ -203,6 +214,7 @@ To view details of related series, right-click on the study row and select View 
 #### 7. Export (Under Development)
 
 #### 8. Delete (Under Development)   
+
 
 
 
@@ -291,9 +303,9 @@ Note: Trial button is available if the study is associated with a timepoint.
 
 To view measurements and manipulate the lesions, click Measurements button at the top-right of the workspace. The Measurements table will be displayed at the right side of the workspace. To hide the Measurements the table, click Measurements button.   
 
-![Measurements](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Measurements.png)   
-
 Note: Measurements button is available if the study is associated with a timepoint.     
+
+![Measurements](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Measurements.png)   
 
 #### 3.4.1. Target Tool      
 
