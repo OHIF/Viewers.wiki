@@ -1,6 +1,6 @@
 ## Installation
 ### Windows Installer
-On Windows, the easiest way to install LesionTracker is using the provided Windows Installer.
+On Windows, the easiest way to install LesionTracker is using the provided Windows Installer. You can download the latest version of LesionTracker installer from [OHIF](ohif.org)
 
 1. After you have obtained the latest version of LesionTracker installer, double-click the installer to install the application.
 2. When you start the installer, setup wizard will pop up.
