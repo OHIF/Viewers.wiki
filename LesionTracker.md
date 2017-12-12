@@ -236,7 +236,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
         1. Double-click the desired series thumbnail.   
         2. Drag and drop the desired series thumbnail on the image viewer.   
 
-            ![Studies Panel](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Studies_Panel.png)   
+        ![Studies Panel](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Studies_Panel.png)   
 
 * **Zoom**  
 
@@ -244,40 +244,51 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
    
     1. Select Zoom Tool and down on the image with the left mouse button.
     2. Down on the image the right mouse button without selecting Zoom Tool.  
-    <!-- (Add Zoom Tool screenshot) -->  
+    
+    ![Zoom](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Studies_Panel.png)   
         
 * **Levels**  
 
-    There are a couple of ways to change the window/level of the image:
-    1. Select Levels Tool and drag on the image with the left mouse button. Dragging up decreases the level and dragging left decreases the window width.
+    There are a couple of ways to change the window/level of the image:   
+
+    1. Select Levels Tool and drag on the image with the left mouse button. Dragging up decreases the level and dragging left decreases the window width.   
+
+    ![Window W/L](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_WL.png)   
+
     2. Alternatively, you can use default Window/Level Presets which are defined in User Preferences dialog or create your window level values.  
-    <!-- (Add Levels Tool screenshot) -->  
+    
+    ![Window W/L Presets](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_WL_Presets.png)   
     
 * **Pan Tool**  
 
     There are a couple of ways to pan the image:
     1. Select Pan Tool and move the image around the screen with the left mouse button.  
     2. Move the image around the screen with the middle mouse button without selecting Pan Tool.
-    <!-- (Add Pan Tool screenshot) -->  
+    
+    ![Pan Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Pan.png)   
 
 * **Scroll Tool**  
 
     There are a number of ways to scroll images:
     1. Scroll up and down the mouse wheel.
     2. Drag the scroll bar at the right side of the image viewer.  
-    3. Use Up and Down buttons on the keyboard.
+    3. Use Up and Down buttons on the keyboard.   
+
+    ![Scroll Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Scroll.png)   
 
 #### 3.3. Response Criteria  
 
 LesionTracker supports Conformance Checks for RECIST 1.1 and click Trial to view Response Criteria details.  
  
 Note: Trial button is available if the study is associated with a timepoint.     
-    <!-- (Add Response Criteria screenshot) -->  
+
+![Response Criteria](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Response_Criteria.png)   
 
 #### 3.4. Measurements   
 
 To view measurements and manipulate the lesions, click Measurements button at the top-right of the workspace. The Measurements table will be displayed at the right side of the workspace. To hide the Measurements the table, click Measurements button.   
-    <!-- (Add Overal Measurements table screenshot) -->  
+
+![Measurements](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Measurements.png)   
 
 Note: Measurements button is available if the study is associated with a timepoint.     
 
