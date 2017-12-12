@@ -190,7 +190,8 @@ To unlink a timepoint association with a study, right-click on the study row and
 #### 4. View Series Details   
 
 To view details of related series, right-click on the study row and select View Series Details option on the Study Context Menu, then Series Details dialog will pop up. Series Details dialog gives a summary of the selected study.  
-<!-- (Add Study Context Menu screenshot by selecting View Series Details option) -->
+
+![View Series Details](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Series_Details.png)   
 
 #### 5. Anonymize (Under Development)
 
@@ -205,12 +206,14 @@ To view details of related series, right-click on the study row and select View 
 ### 3. Viewer   
 
 After you double-click the study, you will be redirected to Viewer page.
-<!-- (Add Viewer layout with the sections) -->
+
+![Viewer](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Viewer.png)   
 
 #### 3.1. Image Viewer   
 
-Image Viewer provides to view and edit images. The basic patient and study data is displayed on the Image Viewer.
-<!-- (Add Image Viewer screenshot with overlay data) -->
+Image Viewer provides to view and edit images. The basic patient and study data is displayed on the Image Viewer.   
+
+![Image Viewer](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Image_Viewer.png)   
 
 #### 3.2. Image Manipulation Tools  
 
@@ -223,11 +226,17 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
     * **Quick Switch Tool**   
     
         Quick Switch Tool in the middle of the toolbar allows you to switch studies and series for the active image viewer easily. Selected series will be colored by the theme colors.   
-            <!-- (Add Quick Switch screenshot) -->
+
+      ![Quick Switch Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Quick_Switch_Tool.png)   
         
-    * **Studies Panel**?   
-        Studies Panel at the left side of the workspace allows you to change 
-            <!-- (Add Studies panel screenshot) -->
+    * **Studies Panel** 
+ 
+        Studies Panel at the left side of the workspace allows you to change studies and series. Click Studies button to toggle Studies Panel. You can view images in two ways:   
+        
+        1. Double-click the desired series thumbnail.   
+        2. Drag and drop the desired series thumbnail on the image viewer.   
+
+            ![Studies Panel](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Studies_Panel.png)   
 
 * **Zoom**  
 
