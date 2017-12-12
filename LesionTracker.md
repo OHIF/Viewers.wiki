@@ -172,17 +172,20 @@ To view a study, simply double-click on the study row or select View option on t
 
 1. To link a study with a timepoint, right-click on the study row and select Associate option on the Study Context Menu. You will see Study Association dialog.
 2. To link multiple studies at the same time, hold Shift key and select studies you would like to associate, then right-click and select Associate on the Study Context Menu
-<!-- (Add Study Context Menu screenshot by selecting Associate option) -->
+
+![Select Associate](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Select_Associate.png)   
 
 #### 2.1. Study Association Dialog   
 
 Study Association dialog allows you to select/unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click Save to save association.
-<!-- (Add Study Association Dialog screenshot) -->
+
+![Association Dialog](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Association_Dialog.png)   
 
 #### 3. Remove Timepoint Association   
 
 To unlink a timepoint association with a study, right-click on the study row and select Remove Association option on the Study Context Menu. Remove Association will be disabled if the study is already dissociated.  
-<!-- (Add Study Context Menu screenshot by selecting Remove Association option) -->
+
+![Remove Associate](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Remove_Associate.png)   
 
 #### 4. View Series Details   
 
