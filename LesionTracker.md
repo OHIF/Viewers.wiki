@@ -296,59 +296,84 @@ Note: Measurements button is available if the study is associated with a timepoi
 
 1. To create a target, select Target Tool and click on the image.  
 2. Hold, drag and release the mouse button to create the target.   
+
+![Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target.png)   
+
 3. To label the target, click Add Label button.   
+
+![Target Label](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Label.png)   
+
 4. To resize the measurement, hover the mouse over the end points of the target then click and drag.   
-    <!-- (Add Target Tool screenshot) -->  
 5. To rename the lesion, click the lesion number in the Measurements table then click Relabel.   
+
+![Rename Target](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Rename.png)   
+
 6. To delete the lesion, click the lesion number in the Measurements table then click Delete. It will delete the lesion from the Measurements table and the image.
-    <!-- (Add Target screenshot) -->  
+
+![Delete Target](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Delete.png)   
     
 #### 3.4.2. CR Target Tool   
 
 1. To make a lesion completely resolved, click Target Tool and select CR Target from Target Tool pop up.   
-    <!-- (Add CR Target Tool screenshot) -->  
+
+![CR Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_CR.png)   
 
 #### 3.4.3. UN Target Tool   
 
 1. To mark a lesion as unknown, click Target Tool and select UN Target from Target Tool pop up.   
-    <!-- (Add UN Target Tool screenshot) -->  
+![UN Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_UN.png)   
     
 #### 3.4.4. Non-Target Tool   
 
 1. To create a non-target, select Non-Target Tool and click on the image.   
 2. Hold, drag and release the mouse button to create a non-target.   
-3. Select Lesion Location and Lesion Location Response then click Confirm.
-    <!-- (Add Non-Target screenshot) -->  
+
+![Non-Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_NonTarget_Tool.png)   
+
+3. Select Lesion Location and Lesion Location Response then click Confirm.   
+
+![Non-Target Select Location](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_NonTarget_Select_Location.png)   
     
 #### 3.4.5. View Lesion   
 
 To view the lesion on the image, click the measurement record in the Measurements table then the image which includes the lesion will be displayed by activating the selected lesion.   
-    <!-- (Add Active Lesion screenshot) -->  
+
+![View Lesion](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Lesion.png)   
 
 #### 3.4.6. Conformance Checks
 
 Any lesion that will conflict with Response Criteria for RECIST 1.1 will be flagged in the Measurements table. To view criteria noncomformities, click the icon at the left of the lesion record in the Measurements table.   
-    <!-- (Add Conformance Checks screenshot) -->    
+
+![Conformance Check](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Conformance_Check.png)   
 
 #### 3.4.7. Reports
 
-To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. A PDF file which includes target and non-target measurements with annotated image snapshots will be created.  
-    <!-- (Add generated report screenshot) -->  
+To generate reports of measurements, click Generate Report button at the bottom of the Measurements table. 
+
+![Generate PDF](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Generate_Report.png)   
+
+A PDF file which includes target and non-target measurements with annotated image snapshots will be created.  
+
+![Report PDF](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Report_PDF.png)   
     
 #### 3.4.8. Save   
 
 There a couple of ways to save changes:
-1. Click Save button at the top-right of the workspace.
-2. Click Study list to save changes and go back to Study List.  
-    <!-- (Add Save button ans Study list screenshots) -->  
+1. Click Save button at the top-right of the workspace.   
 
+![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save1.png)   
+
+2. Click Study list to save changes and go back to Study List.  
+![Save](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Save2.png)   
 
 #### 3.5. Timepoint Comparison   
 
 LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate the measurements on the timepoint images. To launch the compare mode:   
+
 1. Associate a study with Follow-up timepoint then double-click Follow-up study. Follow-up and Baseline studies will be displayed in 1x2 layout and Baseline study will show the image which includes the first target measurement as default. 
 2. Measurements in the Follow-up must be created in the same order as they were on Baseline.   
-    <!-- (Add Comparison Mode screenshot) -->   
+
+![Compare Mode](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CompareMode.png)   
     
     #### 3.5.1. Comparison   
     Comparison tab in the Measurements table allows you to display lesions in the timepoint compared.      
@@ -459,14 +484,14 @@ LesionTracker supports configuration of multiple servers and allows to switch be
 
 To view User Preferences dialog, select Preferences on the Configuration menu. User Preferences dialog includes a couple of tabs:   
 
-**1. Keyboard Shortcuts**  
+     **1. Keyboard Shortcuts**  
 
-There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
+     There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
       <!-- (Add Keyboard Shortcuts tab screenshot) -->   
 
-**2. Window W/L**   
+     **2. Window W/L**   
 
-There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
+     There are a number of default Window Width/Level settings in the Window W/L tab. To create a new setting, enter the desired column field.   
      <!-- (Add Window W/L tab screenshot) -->   
 
 #### 5. Change Password   
