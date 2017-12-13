@@ -440,37 +440,44 @@ To check the size of a lesion without adding to the Measurements table, select *
      
 <kbd>![Temp Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Temp_Tool.png)</kbd>      
 
-#### 3.7.2. Reset Tool   
+#### 3.7.2. Stack Scroll Tool   
+
+To scroll images;
+
+1. Click More button and select **Stack Scroll Tool**.   
+2. Drag down and up on the image viewer with the left mouse button.  
+
+#### 3.7.3. Reset Tool   
 
 To reset the geometric orientation, position and magnification of the image in the active image viewer, click More button and select **Reset Tool**.  
 
 <kbd>![Reset](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Reset.png)</kbd>   
 
-#### 3.7.3. Rotate Right Tool   
+#### 3.7.4. Rotate Right Tool   
 
 To rotate the image in the active image viewer 90 degree clockwise, click More button and select **Rotate Right Tool**.     
 
 <kbd>![Rotate Right](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Rotate_Right.png)</kbd>      
 
-#### 3.7.4. Flip H Tool   
+#### 3.7.5. Flip H Tool   
 
 To flip the image in the active image viewer horizontally, click More button and select **Flip H Tool**.  
 
 <kbd>![FlipH](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipH.png)</kbd>      
  
-#### 3.7.5. Flip V Tool   
+#### 3.7.6. Flip V Tool   
 
 To flip the image in the active image viewer vertically, click More button and select **Flip V Tool**.  
 
 <kbd>![FlipV](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_FlipV.png)</kbd>      
 
-#### 3.7.6. Invert Tool   
+#### 3.7.7. Invert Tool   
 
 To flip the image in the active image viewer, click More button and select **Invert Tool**.  
 
 <kbd>![Invert](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Invert.png)</kbd>      
 
-#### 3.7.7. Magnify Tool   
+#### 3.7.8. Magnify Tool   
 
 Magnify Tool allows to zoom in a part of the image without changing zoom level of the whole image.  
 
@@ -479,7 +486,7 @@ Magnify Tool allows to zoom in a part of the image without changing zoom level o
 
 <kbd>![Magnify](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Magnify.png)</kbd>      
 
-#### 3.7.8. Ellipse Tool   
+#### 3.7.9. Ellipse Tool   
 
 Ellipse Tool allows you to draw elliptical annotation with mean and standard deviation values.
 
@@ -488,7 +495,7 @@ Ellipse Tool allows you to draw elliptical annotation with mean and standard dev
 
 <kbd>![Ellipse](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Ellipse.png)</kbd>       
 
-#### 3.7.9. Download   
+#### 3.7.10. Download   
 
 To save the screenshot of the current active viewport by setting image sizes:
 
@@ -497,7 +504,7 @@ To save the screenshot of the current active viewport by setting image sizes:
 
 <kbd>![Download](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Download.png)</kbd>       
 
-#### 3.7.10. CINE Tool  
+#### 3.7.11. CINE Tool  
 
 CINE Tool allows to stack through images in the active viewport.  
 
