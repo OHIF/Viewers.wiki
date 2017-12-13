@@ -503,6 +503,7 @@ CINE Tool allows to stack through images in the active viewport.
 
 1. Click More button and click **CINE Tool**. The CINE dialog will pop up.  
 2. Click the desired media options from the CINE dialog.  
+3. To close CINE dialog, click **CINE Tool**.  
 
 <kbd>![CINE](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_CINE.png)</kbd>       
 
