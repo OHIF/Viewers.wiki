@@ -319,11 +319,11 @@ _Note:_ Measurements button is available if the study is associated with a timep
 ![Target Label](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Label.png)   
 
 4. To resize the measurement, hover the mouse over the end points of the target then click and drag.   
-5. To rename the lesion, click the lesion number in the Measurements table then click Rename.   
+5. To rename the lesion, click the lesion number in the Measurements table then click **Rename**   
 
 ![Rename Target](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Rename.png)   
 
-6. To delete the lesion, click the lesion number in the Measurements table then click Delete. It will delete the lesion from the Measurements table and the image.
+6. To delete the lesion, click the lesion number in the Measurements table then click **Delete**. It will delete the lesion from the Measurements table and the image.
 
 ![Delete Target](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Delete.png)   
     
@@ -349,6 +349,10 @@ _Note:_ Measurements button is available if the study is associated with a timep
 3. Select Lesion Location and Lesion Location Response then click **Confirm**.   
 
 ![Non-Target Select Location](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_NonTarget_Select_Location.png)   
+
+4. To resize the measurement, hover the mouse over the end points of the non-target then click and drag.   
+5. To rename the lesion, click the lesion number in the Measurements table then click **Rename**
+6. To delete the lesion, click the lesion number in the Measurements table then click **Delete**. It will delete the lesion from the Measurements table and the image.
     
 #### 3.4.5. View Lesion   
 
