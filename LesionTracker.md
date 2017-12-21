@@ -16,7 +16,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 <kbd>![After Prerequisites](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_After_Prerequisites.png)   </kbd>
 
-6. Read the license agreement, and if you agree, click **I accept the terms in the license agreement** and then click the **Next**.   
+6. Read the license agreement, and if you agree, click **I accept the terms in the License Agreement** and then click the **Next**.   
 
 <kbd>![License Aggrement](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_License_Aggrement.png)</kbd>   
 
@@ -24,7 +24,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 <kbd>![Select Location](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Select_Location.png)</kbd>   
 
-8. Click the **Install** to start the installation.   
+8. Click the **Install** to start the installation and the installation will be started.   
 
 <kbd>![Launch Installation](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Installation.png)</kbd>   
 
@@ -33,9 +33,9 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 <kbd>![Finish](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Finish.png)</kbd>   
 
 10. When the installation is done,
-* You will see the final dialog which gives the URLs to connect to LesionTracker viewer and Orthanc Server. 
+* You will see the final dialog which gives the URLs in order to connect to LesionTracker Viewer and Orthanc Server. 
 
-    * It will launch computer's default browser and display LesionTracker image viewer if you click 'http://localhost:3000'
+    * It will launch computer's default browser and display LesionTracker Viewer if you click 'http://localhost:3000'
     * It will launch computer's default browser and enables to upload studies to Orthanc Server if you click 'http://localhost:8042'   
 
 <kbd>![Final](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Final.png)</kbd>   
@@ -53,7 +53,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 
 12. After the installation is completed,
 * You can find the project folder in C:\Program Files\OHIF\LesionTracker if you use the default installation location.
-* You will find 4 program executables in the project folder:   
+* You will find 4 program executables which eases managing the services in the project folder:   
 
     * **Start Services.exe:** Starts LesionTracker, MongoDB and Orthanc services manually.
     * **Stop Services.exe:** Stops LesionTracker, MongoDB and Orthanc services manually.
@@ -72,9 +72,6 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 3. Click **Apps** on the Settings menu. 
 4. Select **Apps & features** from the left panel.  
 5. Find the LesionTracker in programs list and click LesionTracker, then click the **Uninstall**.  
-
-<kbd>![Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Uninstall.png)</kbd>   
-
 6. Click **Uninstall** from the LesionTracker Setup dialog.  
 
 <kbd>![Launch Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Uninstall.png)</kbd>   
@@ -82,7 +79,7 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 When the uninstallation is done, the uninstallation will remove;  
 
 * Prerequisites: MongoDB, nodejs and Orthanc Server  
-* The project folder, OHIF from C:\Program Files  
+* The project folder, OHIF, from C:\Program Files  
 * Background Services: LesionTracker Server, MongoDB and Orthanc services  
 * Shortcuts: LesionTracker and Orthanc Server shortcuts on the Desktop  
 
@@ -101,7 +98,7 @@ Orthanc is an open-source, simple and powerful standalone DICOM server which eas
 
 <kbd>![Drag and Drop Studies](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Drag_and_Drop.png)</kbd>   
 
-3. Click **Start the Upload** and wait until the upload is complete.   
+3. Click **Start the upload** and wait until the upload is complete.   
 
 <kbd>![Start the Upload](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Orthanc_Start_Upload.png)</kbd>   
 
@@ -177,7 +174,7 @@ When you right-click on the study row, Study Context Menu will pop up. Study Con
 
 There are a couple of ways to view a study:    
 
-* Simply double-click on the study row   
+* Simply double-click on the study row.   
 * Select **View** option on the Study Context Menu, then you will be redirected to Viewer page.
 
 <kbd>![View Study](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_View_Study.png)</kbd>   
@@ -191,7 +188,7 @@ There are a couple of ways to view a study:
 
 #### 2.1. Study Association Dialog   
 
-Study Association dialog allows you to select and unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click **Save** to save association.
+Study Association dialog allows you to select and unselect Timepoint Type for the selected study or studies. Also, it will include all studies within 14 days of your selected studies, in case you forgot to select a study. After you identify timepoints for the selected study or studies, click **Save** to save the association.
 
 <kbd>![Association Dialog](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Association_Dialog.png)</kbd>   
 
@@ -240,7 +237,7 @@ Image Manipulation Tools are available in the toolbar at the top of the workspac
 
     * **Quick Switch Tool**   
     
-        Quick Switch Tool in the middle of the toolbar allows you to switch studies and series for the active image viewer easily. Selected series will be colored by the theme colors.   
+        Quick Switch Tool in the top-middle of the workspace allows you to switch studies and series for the active image viewer easily. Selected series will be colored by the theme colors.   
 
       <kbd>![Quick Switch Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Quick_Switch_Tool.png)</kbd>   
         
@@ -314,7 +311,7 @@ _Note:_ Measurements button is available if the study is associated with a timep
 
 <kbd>![Target Tool](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target.png)</kbd>   
 
-3. To label the target, click Add Label button.   
+3. To label the target, click **Add Label** button.   
 
 <kbd>![Target Label](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Target_Label.png)</kbd>   
 
@@ -546,7 +543,7 @@ To view User Preferences dialog, select **Preferences** on the Configuration men
 
    &nbsp; &nbsp; **1. Keyboard Shortcuts**  
     
-   &nbsp; &nbsp; There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into tool field.   
+   &nbsp; &nbsp; There are a number of default shortcuts for the defined tools. To change the shortcut for the tool, type the desired key into the tool field.   
 
 <kbd>![Keyboard Shortcuts](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Keyboard_Shortcuts.png)</kbd>   
 
