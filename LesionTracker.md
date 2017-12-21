@@ -72,6 +72,9 @@ On Windows, the easiest way to install LesionTracker is using the provided Windo
 3. Click **Apps** on the Settings menu. 
 4. Select **Apps & features** from the left panel.  
 5. Find the LesionTracker in programs list and click LesionTracker, then click the **Uninstall**.  
+
+<kbd>![Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Uninstall.png)</kbd>   
+
 6. Click **Uninstall** from the LesionTracker Setup dialog.  
 
 <kbd>![Launch Uninstall](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_Installer_Launch_Uninstall.png)</kbd>   
@@ -413,6 +416,8 @@ LesionTracker allows to compare Baseline and Follow-up timepoints and manipulate
     
 &nbsp; &nbsp; To scroll between two series synchronously, click More button and select **Stack Scroll Tool**.   
 
+<kbd>![Stack Scroll](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_StackScroll_Multiple.png)</kbd>   
+
 &nbsp; &nbsp; **3.5.5. Assessment Progress** 
    
 &nbsp; &nbsp; Assessment Progress icon displays the progress of target and non-target lesions which are assessed out of total lesions. Number in the middle of the icon shows the number of lesions which are not assessed.  
@@ -443,6 +448,8 @@ To scroll images;
 
 1. Click More button and select **Stack Scroll Tool**.   
 2. Drag down and up on the image viewer with the left mouse button.  
+
+<kbd>![Stack Scroll](https://github.com/OHIF/Viewers/blob/master/img/LesionTracker/LT_StackScroll_Single.png)</kbd>   
 
 #### 3.7.3. Reset Tool   
 
