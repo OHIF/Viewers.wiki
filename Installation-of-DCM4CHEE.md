@@ -203,6 +203,7 @@ cp -r $DCM4CHEE_ARC/configuration/dcm4chee-arc $WILDFLY_HOME/standalone/configur
 Note: Beside LDAP Connection configuration dcm4chee-arc/ldap.properties, the private key dcm4chee-arc/key.jks used in TLS connections are not stored in LDAP. Ensure that one's LDAP specific values are present in the file $WILDFLY_HOME/standalone/configuration/dcm4chee-arc/ldap.properties.   
 
 2. The Java EE 7 Full Profile configuration can be used as base configuration. To preserve the original WildFly configuration one may copy the original configuration file for JavaEE 7 Full Profile:   
+
 ```
 > cd $WILDFLY_HOME/standalone/configuration/   
 > cp standalone-full.xml dcm4chee-arc.xml
