@@ -45,7 +45,7 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 ```
 # generate directory dcm4che's password
 
-[root@dlp ~]# slappasswd
+> slappasswd
 
 New password:
 Re-enter new password:
@@ -54,7 +54,7 @@ Re-enter new password:
 ```
 
 ```
-[root@dlp ~]# vi chdomain.ldif 
+> vi chdomain.ldif 
 
 # specify the password generated above for "olcRootPW" section  
 
@@ -90,7 +90,7 @@ olcAccess: {2}to * by dn="cn=admin,dc=dcm4che,dc=org" write by * read
 ```
 
 ```
-[root@dlp ~]# vi basedomain.ldif 
+> vi basedomain.ldif 
 
 dn: cn=admin,dc=dcm4che,dc=org
 changetype: add
