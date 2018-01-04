@@ -2,11 +2,11 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 
 
 ## Requirements   
-* Java SE 8 or later
+* [Java SE 8 or later](http://openjdk.java.net/)
 * [dcm4chee-arc-5.11.0-mysql](https://sourceforge.net/projects/dcm4che/files/dcm4chee-arc-light5/5.11.0/)
 * [Wildfly 11.0.0.Final](http://wildfly.org/downloads/)
 * [MySQL](https://dev.mysql.com/downloads/mysql/)
-*[JDBC Driver for MySQL](https://www.mysql.com/products/connector/)
+* [JDBC Driver for MySQL](https://www.mysql.com/products/connector/)
 * OpenLDAP
 * LDAP Browser: [Apache Directory Studio 2.0.0-M9](https://directory.apache.org/studio/downloads.html)
 
