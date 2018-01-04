@@ -33,15 +33,11 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 
 ```
 > sudo su
-[root@dlp ~]# yum -y install openldap-servers openldap-clients
-[root@dlp ~]# cp /usr/share/openldap-servers/DB_CONFIG.example /var/lib/ldap/DB_CONFIG
-
-[root@dlp ~]# chown ldap. /var/lib/ldap/DB_CONFIG
-
-[root@dlp ~]# /etc/rc.d/init.d/slapd start
-
-Starting slapd: [ OK ]
-[root@dlp ~]# chkconfig slapd on 
+> yum -y install openldap-servers openldap-clients
+> cp /usr/share/openldap-servers/DB_CONFIG.example /var/lib/ldap/DB_CONFIG
+> chown ldap. /var/lib/ldap/DB_CONFIG
+> /etc/rc.d/init.d/slapd start
+> chkconfig slapd on 
 ```
 
 2. Set your domain name on LDAP DB. 
