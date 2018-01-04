@@ -87,7 +87,7 @@ dn: olcDatabase={2}bdb,cn=config
 changetype: modify
 add: olcAccess
 olcAccess: {0}to attrs=userPassword,shadowLastChange by
-  dn="cn=Manager,dc=srv,dc=world" write by anonymous auth by self write by * none
+  dn="cn=admin,dc=dcm4che,dc=org" write by anonymous auth by self write by * none
 olcAccess: {1}to dn.base="" by * read
 olcAccess: {2}to * by dn="cn=admin,dc=dcm4che,dc=org" write by * read
 
@@ -195,7 +195,7 @@ Note: Beside LDAP Connection configuration dcm4chee-arc/ldap.properties, the pri
 ```
 > cd $WILDFLY_HOME
 > unzip $DCM4CHEE_ARC/jboss-modules/jdbc-jboss-modules-1.0.0-mysql.zip
-> cp mysql-connector-java-5.x.x/mysql-connector-java-5.x.x-bin.jar modules/com/mysql/main/
+> cp mysql-connector-java-5.1.45/mysql-connector-java-5.1.45-bin.jar modules/com/mysql/main/
 ```
 
 Verify, that the actual JDBC Driver file name matches the path in the provided module.xml, e.g.:
@@ -204,7 +204,7 @@ Verify, that the actual JDBC Driver file name matches the path in the provided m
 <?xml version="1.0" encoding="UTF-8"?>
 <module xmlns="urn:jboss:module:1.1" name="com.mysql">
     <resources>
-        <resource-root path="mysql-connector-java-5.x.x-bin.jar"/>
+        <resource-root path="mysql-connector-java-5.1.45-bin.jar"/>
     </resources>
 
     <dependencies>
@@ -438,7 +438,7 @@ to
     Client Id : dcm4chee-arc-rs
     Valid Redirect UIs : /dcm4chee-arc/*
     Access Type : Confidential
-    Note down its Secret-Key under the Credentials tab (This will be required in Step 20) !!!Change this
+    Note down its Secret-Key under the Credentials tab (This will be required in Step 20) 
 
 ```  
 
