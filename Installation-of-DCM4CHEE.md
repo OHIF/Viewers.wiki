@@ -29,7 +29,9 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 ```
 
 ## Setup LDAP Server   
-1. To install OpenLDAP:   
+
+### OpenLDAP with dynamic runtime configuration  
+1. To install and start OpenLDAP:   
 
 ```
 > sudo su
@@ -40,24 +42,60 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 > chkconfig slapd on 
 ```
 
-2. Set your domain name on LDAP DB. 
+2. Set OpenLDAP root password.
 
+* Generate encrypted root password
 ```
-# generate directory dcm4che's password
-
 > slappasswd
 
 New password:
 Re-enter new password:
-{SSHA}xxxxxxxxxxxxxxxxxxxxxxxx 
+{SSHA}xxxROOT_PASSWORDxxx 
+```
+
+* Specify the password generated above for root
 
 ```
+> vi chrootpw.ldif 
+```
+
+```
+dn: olcDatabase={0}config,cn=config
+changetype: modify
+add: olcRootPW
+olcRootPW: {SSHA}xxxROOT_PASSWORDxxx
+```
+
+* Add authentication
+
+```
+> ldapadd -Y EXTERNAL -H ldapi:/// -f chrootpw.ldif   
+
+SASL/EXTERNAL authentication started
+SASL username: gidNumber=0+uidNumber=0,cn=peercred,cn=external,cn=auth
+SASL SSF: 0
+modifying entry "olcDatabase={0}config,cn=config"
+```
+
+2. Set dcm4che domain on LDAP DB. 
+
+* Generate encrypted password for admin
+
+```
+> slappasswd
+
+New password:
+Re-enter new password:
+{SSHA}xxxADMIN_PASSWORDxxx 
+```
+
+* Specify the password generated for 'dcm4che' domain
 
 ```
 > vi chdomain.ldif 
+```
 
-# specify the password generated above for "olcRootPW" section  
-
+```
 dn: olcDatabase={1}monitor,cn=config
 changetype: modify
 replace: olcAccess
@@ -77,7 +115,7 @@ olcRootDN: cn=admin,dc=dcm4che,dc=org
 dn: olcDatabase={2}bdb,cn=config
 changetype: modify
 add: olcRootPW
-olcRootPW: {SSHA}xxxxxxxxxxxxxxxxxxxxxxxx
+olcRootPW: {SSHA}xxxADMIN_PASSWORDxxx  
 
 dn: olcDatabase={2}bdb,cn=config
 changetype: modify
@@ -86,7 +124,23 @@ olcAccess: {0}to attrs=userPassword,shadowLastChange by
   dn="cn=admin,dc=dcm4che,dc=org" write by anonymous auth by self write by * none
 olcAccess: {1}to dn.base="" by * read
 olcAccess: {2}to * by dn="cn=admin,dc=dcm4che,dc=org" write by * read
+```
 
+* Add authentication
+
+```
+> ldapmodify -Y EXTERNAL -H ldapi:/// -f chdomain.ldif   
+
+SASL/EXTERNAL authentication started
+SASL username: gidNumber=0+uidNumber=0,cn=peercred,cn=external,cn=auth
+SASL SSF: 0
+modifying entry "olcDatabase={1}monitor,cn=config"
+
+modifying entry "olcDatabase={2}bdb,cn=config"
+
+modifying entry "olcDatabase={2}bdb,cn=config"
+
+modifying entry "olcDatabase={2}bdb,cn=config"
 ```
 
 ```
@@ -98,25 +152,24 @@ objectClass: simpleSecurityObject
 objectClass: organizationalRole
 cn: admin
 description: LDAP administrator
-userPassword: {SSHA}xxxxxxxxxxxxxxxxxxxxxxxx
-```
-
-### OpenLDAP with dynamic runtime configuration  
-1. Import LDAP schema files for OpenLDAP runtime configuration, using OpenLDAP CL utility ldapadd, e.g.:  
+userPassword: {SSHA}xxxADMIN_PASSWORDxxx 
 
 ```
-> sudo ldapadd -Y EXTERNAL -H ldapi:/// -f $DCM4CHEE_ARC/ldap/slapd/dicom.ldif
-> sudo ldapadd -Y EXTERNAL -H ldapi:/// -f $DCM4CHEE_ARC/ldap/slapd/dcm4che.ldif
-> sudo ldapadd -Y EXTERNAL -H ldapi:/// -f $DCM4CHEE_ARC/ldap/slapd/dcm4chee-archive.ldif
-``` 
-
-2. Directory Base DN and Root User DN can be modified by changing the values of attributes   
 
 ```
-olcSuffix: dc=nodomain
-olcRootDN: cn=admin,dc=nodomain 
-```
+> ldapadd -x -D cn=admin,dc=dcm4che,dc=org -W -f basedomain.ldif 
 
+Enter LDAP Password:     # admin password
+
+adding new entry "dc=dcm4che,dc=org"
+
+adding new entry "cn=admin,dc=dcm4che,dc=org"
+
+adding new entry "ou=People,dc=dcm4che,dc=org"
+
+adding new entry "ou=Group,dc=dcm4che,dc=org"
+
+```
 
 ### Apache DS 2.0.0   
 
