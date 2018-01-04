@@ -4,8 +4,9 @@ OHIF Viewer DCM4CHEE Server is built on Linux operating system with MySQL databa
 ## Requirements   
 * Java SE 8 or later
 * [dcm4chee-arc-5.11.0-mysql](https://sourceforge.net/projects/dcm4che/files/dcm4chee-arc-light5/5.11.0/)
-* [Wildfly 11.0.0](http://wildfly.org/downloads/)
-* MySQL
+* [Wildfly 11.0.0.Final](http://wildfly.org/downloads/)
+* [MySQL](https://dev.mysql.com/downloads/mysql/)
+*[JDBC Driver for MySQL](https://www.mysql.com/products/connector/)
 * OpenLDAP
 * LDAP Browser: [Apache Directory Studio 2.0.0-M9](https://directory.apache.org/studio/downloads.html)
 
@@ -57,9 +58,7 @@ Re-enter new password:
 
 ```
 > vi chrootpw.ldif 
-```
 
-```
 dn: olcDatabase={0}config,cn=config
 changetype: modify
 add: olcRootPW
@@ -239,7 +238,7 @@ Note: Beside LDAP Connection configuration dcm4chee-arc/ldap.properties, the pri
 > unzip $DCM4CHEE_ARC/jboss-modules/ecs-object-client-jboss-modules-3.0.0.zip
 ```
 
-8. Install [JDBC Driver for MySQL](https://www.mysql.com/products/connector/) 
+8. Install JDBC Driver for MySQL
 
 ```
 > cd $WILDFLY_HOME
@@ -333,24 +332,24 @@ Verify, that JBoss started successfully.
 
 14. Deploy DCM4CHEE Archive 5.x using JBoss CLI, e.g.:   
 ```
-[standalone@localhost:9990 /] deploy $DCM4CHEE_ARC/deploy/ dcm4chee-arc-ear-5.x.x-mysql.ear
+[standalone@localhost:9990 /] deploy $DCM4CHEE_ARC/deploy/ dcm4chee-arc-ear-5.11.0-mysql.ear
 ```
 
 Verify that the Web UI is accessible at http://localhost:8080/dcm4chee-arc/ui2.   
 
 One may undeploy DCM4CHEE Archive at any time using JBoss CLI, e.g.:   
 ```
-[standalone@localhost:9990 /] undeploy dcm4chee-arc-ear-5.x.x-mysql.ear
+[standalone@localhost:9990 /] undeploy dcm4chee-arc-ear-5.11.0-mysql.ear
 ```
 ## Setup Secured Wildfly
 Follow the LDAP/Database and related configuration first.   
 
 ### Requirements
 * Java 8
-* [dcm4chee-5.11.0-mysql-secure-ui](https://sourceforge.net/projects/dcm4che/files/dcm4chee-arc-light5/5.11.0/), 
-* [Wildfly 11.0.0](http://wildfly.org/downloads/), 
+* [dcm4chee-5.11.0-mysql-secure-ui](https://sourceforge.net/projects/dcm4che/files/dcm4chee-arc-light5/5.11.0/)  
+* [Wildfly 11.0.0](http://wildfly.org/downloads/)  
 * [Keycloak-Overlay-3.4.3.Final and Keycloak Wildfly Client Adapter](http://www.keycloak.org/downloads.html)   
-* maven
+* [Maven](https://maven.apache.org/download.cgi)
 
 
 ### Environment Variables   
@@ -443,7 +442,7 @@ to
 
 ```
     mvn clean
-    mvn install -Dsecure=ui
+    mvn install -Dsecure=all
 ```
 
 8. Update the DCM4CHE dcm4chee-arc-light libraries as JBoss modules:   
@@ -524,8 +523,8 @@ to
 19. To configure Keycloak settings (done in steps above) in Wildfly configuration for secure UI   
 
 ```
-  /subsystem=keycloak/secure-deployment=dcm4chee-arc-ui2-5.x-secure.war/:add(realm=dcm4che,resource=dcm4chee-arc-ui,realm-public-key=<Public-Key>,auth-server-url=/auth)
-  /subsystem=keycloak/secure-deployment=dcm4chee-arc-ui2-5.x-secure.war/credential=secret:add(value=<Secret-Key>)
+  /subsystem=keycloak/secure-deployment=dcm4chee-arc-ui2-5.11.0-secure.war/:add(realm=dcm4che,resource=dcm4chee-arc-ui,realm-public-key=<Public-Key>,auth-server-url=/auth)
+  /subsystem=keycloak/secure-deployment=dcm4chee-arc-ui2-5.11.0-secure.war/credential=secret:add(value=<Secret-Key>)
 ```
 
 20. To configure Keycloak settings (done in steps above) in Wildfly configuration for secure RESTful services
