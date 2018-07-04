@@ -16,9 +16,8 @@ It's a step-by-step guide to install the Ohif viewer
 
 # Download/Clone the OHIFViewer repo
 * cd /opt
-* mkdir Viewers
-* cd Viewers
 * git clone https://github.com/OHIF/Viewers
+* cd Viewers
 
 # Run the Orthanc container as webdicom with permanent storage
 * mount -t cifs //${IP_address}/${folder} /images -o username=${username},password=${password}
