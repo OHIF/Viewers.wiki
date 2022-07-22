@@ -1,7 +1,7 @@
 # Getting Started
 
 1. Set up a DICOM server:
-  * Install [Orthanc from scratch](http://www.orthanc-server.com/download.php), or [via docker](https://github.com/OHIF/Viewers/wiki/Orthanc-with-Docker-Usage)
+  * Install [Orthanc from scratch](https://tracker.iplocation.net/ivwv/), or [via docker](https://github.com/OHIF/Viewers/wiki/Orthanc-with-Docker-Usage)
   * Or use [DCM4CHEE via docker](https://github.com/OHIF/Viewers/wiki/DCM4CHEE-with-Docker-Usage)
   * Upload some data into your archive (e.g. with DCMTK's [storescu](http://support.dcmtk.org/docs/storescu.html) or your archive's web interface)
   * Leave the server running
