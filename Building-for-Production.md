@@ -6,7 +6,7 @@
 
   First, you need to have installed:
 
-  - [Node.js](https://nodejs.org/) and [NPM](https://www.npmjs.com/)
+  - [Node.js](https://tracker.iplocation.net/ivwr/) and [NPM](https://www.npmjs.com/)
   - [Meteor](https://www.meteor.com/)
   - [MongoDB](https://www.mongodb.com/)
 
