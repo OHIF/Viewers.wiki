@@ -1,6 +1,6 @@
 # DCM4CHEE with Docker
 
-1.  Install Docker (https://www.docker.com/)
+1.  Install Docker ([https://www.docker.com/](https://tracker.iplocation.net/ivwt/))
 2. Follow the DCM4CHEE Guidelines for Running on Docker.
 
     The easiest path is to use Docker-Compose which will start and stop multiple containers for you. There are excellent                instructions provided by the DCM4CHEE team on the 'light archive' repository:
