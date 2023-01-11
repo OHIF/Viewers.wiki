@@ -1,3 +1,7 @@
+# Current updated docs page can be find at https://v3-docs.ohif.org/
+
+
+## Legacy Docs
 **OHIF** is building software for medical imaging applications. We are bringing elegantly architected frameworks, consistent APIs, and openly implemented functional examples to digital healthcare.
 
 This repository holds two distinct applications:
